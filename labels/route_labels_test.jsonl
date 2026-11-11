@@ -1,0 +1,32 @@
+{"id": "which-07", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "which-08", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "which-09", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "which-10", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "twin-06", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "twin-07", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "twin-08", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "pron-06", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "pron-07", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "pron-08", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "num-06", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "num-07", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "num-08", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "multi-05", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "multi-06", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "multi-07", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "bio-04", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "bio-05", "route": "single", "why": "one match fact: one search finds it (golden v1)"}
+{"id": "none-03", "route": "single", "why": "no answer in the corpus: it takes a search to find that out"}
+{"id": "none-04", "route": "single", "why": "no answer in the corpus: it takes a search to find that out"}
+{"id": "rule-04", "route": "none", "why": "cricket rule or term: general knowledge"}
+{"id": "rule-05", "route": "none", "why": "cricket rule or term: general knowledge"}
+{"id": "fame-04", "route": "none", "why": "famous result from before the model's cutoff (Oct 2023)"}
+{"id": "fame-05", "route": "none", "why": "famous result from before the model's cutoff (Oct 2023)"}
+{"id": "recent-03", "route": "single", "why": "looks easy, but it happened after the model's cutoff (Oct 2023)"}
+{"id": "recent-04", "route": "single", "why": "looks easy, but it happened after the model's cutoff (Oct 2023)"}
+{"id": "chain-09", "route": "multi", "why": "two steps: the first answer (a ground or a player) is needed to find the second"}
+{"id": "chain-10", "route": "multi", "why": "two steps: the first answer (a ground or a player) is needed to find the second"}
+{"id": "chain-11", "route": "multi", "why": "two steps: the first answer (a ground or a player) is needed to find the second"}
+{"id": "chain-12", "route": "multi", "why": "two steps: the first answer (a ground or a player) is needed to find the second"}
+{"id": "chain-13", "route": "multi", "why": "two steps: the first answer (a ground or a player) is needed to find the second"}
+{"id": "chain-14", "route": "multi", "why": "two steps: the first answer (a ground or a player) is needed to find the second"}
