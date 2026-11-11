@@ -1,0 +1,40 @@
+{
+  "r4j": {
+    "recall5": 0.911,
+    "mrr": 0.887,
+    "recall20": 0.946,
+    "matches_saved": true,
+    "answer_rung": "r4j",
+    "correct": 0.917,
+    "faithfulness": 0.8095238095238095,
+    "cost_per_query_usd": 0.001272055,
+    "by_category": {
+      "bio": 1.0,
+      "multi": 1.0,
+      "none": 1.0,
+      "num": 1.0,
+      "pron": 0.8,
+      "twin": 0.8,
+      "which": 0.917
+    }
+  },
+  "f5a": {
+    "recall5": 0.911,
+    "mrr": 0.905,
+    "recall20": 0.911,
+    "matches_saved": true,
+    "answer_rung": "f6a",
+    "correct": 0.933,
+    "faithfulness": 0.7946428571428571,
+    "cost_per_query_usd": 0.0012563499999999998,
+    "by_category": {
+      "bio": 1.0,
+      "multi": 1.0,
+      "none": 1.0,
+      "num": 1.0,
+      "pron": 1.0,
+      "twin": 0.6,
+      "which": 1.0
+    }
+  }
+}
