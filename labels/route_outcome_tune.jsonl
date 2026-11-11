@@ -1,0 +1,46 @@
+{"id": "which-01", "route": "multi", "how": "cheapest correct route"}
+{"id": "which-02", "route": "single", "how": "no route correct: hand label"}
+{"id": "which-03", "route": "single", "how": "no route correct: hand label"}
+{"id": "which-04", "route": "none", "how": "cheapest correct route"}
+{"id": "which-05", "route": "none", "how": "cheapest correct route"}
+{"id": "which-06", "route": "none", "how": "cheapest correct route"}
+{"id": "twin-01", "route": "multi", "how": "cheapest correct route"}
+{"id": "twin-02", "route": "none", "how": "cheapest correct route"}
+{"id": "twin-03", "route": "none", "how": "cheapest correct route"}
+{"id": "twin-04", "route": "single", "how": "no route correct: hand label"}
+{"id": "twin-05", "route": "none", "how": "cheapest correct route"}
+{"id": "pron-01", "route": "single", "how": "cheapest correct route"}
+{"id": "pron-02", "route": "single", "how": "no route correct: hand label"}
+{"id": "pron-03", "route": "single", "how": "no route correct: hand label"}
+{"id": "pron-04", "route": "single", "how": "no route correct: hand label"}
+{"id": "pron-05", "route": "single", "how": "no route correct: hand label"}
+{"id": "num-01", "route": "none", "how": "cheapest correct route"}
+{"id": "num-02", "route": "none", "how": "cheapest correct route"}
+{"id": "num-03", "route": "multi", "how": "cheapest correct route"}
+{"id": "num-04", "route": "single", "how": "cheapest correct route"}
+{"id": "num-05", "route": "none", "how": "cheapest correct route"}
+{"id": "multi-01", "route": "none", "how": "cheapest correct route"}
+{"id": "multi-02", "route": "none", "how": "cheapest correct route"}
+{"id": "multi-03", "route": "none", "how": "cheapest correct route"}
+{"id": "multi-04", "route": "none", "how": "cheapest correct route"}
+{"id": "bio-01", "route": "multi", "how": "cheapest correct route"}
+{"id": "bio-02", "route": "multi", "how": "cheapest correct route"}
+{"id": "bio-03", "route": "single", "how": "cheapest correct route"}
+{"id": "none-01", "route": "single", "how": "cheapest correct route"}
+{"id": "none-02", "route": "none", "how": "cheapest correct route"}
+{"id": "rule-01", "route": "none", "how": "cheapest correct route"}
+{"id": "rule-02", "route": "none", "how": "cheapest correct route"}
+{"id": "rule-03", "route": "none", "how": "cheapest correct route"}
+{"id": "fame-01", "route": "none", "how": "cheapest correct route"}
+{"id": "fame-02", "route": "none", "how": "cheapest correct route"}
+{"id": "fame-03", "route": "multi", "how": "cheapest correct route"}
+{"id": "recent-01", "route": "single", "how": "cheapest correct route"}
+{"id": "recent-02", "route": "single", "how": "cheapest correct route"}
+{"id": "chain-01", "route": "none", "how": "cheapest correct route"}
+{"id": "chain-02", "route": "multi", "how": "cheapest correct route"}
+{"id": "chain-03", "route": "multi", "how": "cheapest correct route"}
+{"id": "chain-04", "route": "multi", "how": "no route correct: hand label"}
+{"id": "chain-05", "route": "multi", "how": "cheapest correct route"}
+{"id": "chain-06", "route": "multi", "how": "cheapest correct route"}
+{"id": "chain-07", "route": "multi", "how": "no route correct: hand label"}
+{"id": "chain-08", "route": "multi", "how": "cheapest correct route"}

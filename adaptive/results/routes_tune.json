@@ -1,0 +1,1565 @@
+{
+  "none": {
+    "which-01": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.6549999999999998e-05,
+      "ms": 1470,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Murali Vijay was out for 99 runs in India's second innings, caught behind off the bowling of Mitchell Johnson."
+    },
+    "which-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.9149999999999996e-05,
+      "ms": 1328,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Joe Root top-scored for England in their second innings of the fifth Test of the 2013–14 Ashes in Sydney, making 73 runs. England made a total of 155 runs in that innings."
+    },
+    "which-03": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.385e-05,
+      "ms": 1105,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Joe Root was dismissed for 46 runs, caught behind off the bowling of Pat Cummins."
+    },
+    "which-04": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.46e-05,
+      "ms": 1050,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Ajinkya Rahane was out for 89 runs, and he was caught by Cameron Green."
+    },
+    "which-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.344999999999999e-05,
+      "ms": 1446,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Washington Sundar and Shardul Thakur added 123 runs together in India's first innings at the Gabba Test during the 2020–21 tour of Australia."
+    },
+    "which-06": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.775e-05,
+      "ms": 945,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "In the 2011 Cricket World Cup final, MS Dhoni and Gautam Gambhir added together a total of 109 runs."
+    },
+    "twin-01": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.165e-05,
+      "ms": 1341,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Virat Kohli was dismissed for a golden duck in India's first innings of the day-night Adelaide Test in December 2020, bowled by Josh Hazlewood."
+    },
+    "twin-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.3e-05,
+      "ms": 1275,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Cheteshwar Pujara top-scored for India in their first innings of the Adelaide Test of the 2018–19 series with a score of 123 runs."
+    },
+    "twin-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.09e-05,
+      "ms": 1354,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "In the 2017 IPL final, Mitchell Johnson bowled Mumbai Indians' last over, and Rising Pune Supergiant needed 11 runs from it."
+    },
+    "twin-04": {
+      "correct": 0.5,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.6e-05,
+      "ms": 1101,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Ajinkya Rahane scored a century for India in the Boxing Day Test at the MCG in December 2020, ending his innings on 112 runs after being dismissed by Pat Cummins."
+    },
+    "twin-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.6549999999999998e-05,
+      "ms": 976,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Carlos Brathwaite scored 101 runs for the West Indies against New Zealand at the 2019 Cricket World Cup."
+    },
+    "pron-01": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.85e-05,
+      "ms": 1017,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Pat Cummins took five wickets when England were bowled out for 67 in the Headingley Test of the 2019 Ashes."
+    },
+    "pron-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.6299999999999995e-05,
+      "ms": 1333,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "In the fifth Test of India's 2014 tour of England at The Oval, Bhuvneshwar Kumar and Mohammed Shami put on a last-wicket partnership worth 111 runs."
+    },
+    "pron-03": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.57e-05,
+      "ms": 1312,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "England's score at stumps on day two of the second Test of the 2013–14 Ashes in Adelaide was 172 runs, and the wicket was taken by Mitchell Johnson."
+    },
+    "pron-04": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.075e-05,
+      "ms": 1094,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Jasprit Bumrah was dismissed for 0 runs in the third morning of the December 2020 Adelaide Test by being bowled out by Pat Cummins."
+    },
+    "pron-05": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.385e-05,
+      "ms": 1177,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Australia set England a target of 412 runs in the Lord's Test of the 2015 Ashes."
+    },
+    "num-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.3100000000000002e-05,
+      "ms": 1226,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Josh Hazlewood's bowling figures in that match were 5 wickets for 8 runs."
+    },
+    "num-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.67e-05,
+      "ms": 1049,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Ben Stokes faced 219 balls for his unbeaten 135 in the Headingley Test of the 2019 Ashes."
+    },
+    "num-03": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.6e-05,
+      "ms": 1289,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Jasprit Bumrah's bowling figures in Australia's first innings of the Boxing Day Test at the MCG in December 2018 were 9 overs, 37 runs, and 6 wickets."
+    },
+    "num-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.35e-05,
+      "ms": 882,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "num-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.3100000000000002e-05,
+      "ms": 1178,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Sunrisers Hyderabad made a total of 208 runs batting first in the 2016 IPL final."
+    },
+    "multi-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.09e-05,
+      "ms": 1151,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "In the 2023 Cricket World Cup final, Rohit Sharma scored 47 runs for India, while Travis Head made 137 runs in Australia's chase."
+    },
+    "multi-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.255e-05,
+      "ms": 1264,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "In the Gabba Test of January 2021, India chased a target of 328 runs, and Shubman Gill scored 91 runs in the chase."
+    },
+    "multi-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.525e-05,
+      "ms": 1570,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Joe Root made 77 runs and Jonny Bairstow made 36 runs before they were out on the fourth day of the Headingley Test in the 2019 Ashes."
+    },
+    "multi-04": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.21e-05,
+      "ms": 938,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Fakhar Zaman was reprieved on a score of 3 runs and went on to make 114 runs in the 2017 Champions Trophy final."
+    },
+    "bio-01": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.8199999999999994e-05,
+      "ms": 1369,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Jasprit Bumrah's first Test wicket was Tino Best, and he made his Test debut at the Eden Gardens in Kolkata, India."
+    },
+    "bio-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.115e-05,
+      "ms": 900,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Nathan Lyon's first Test wicket was the West Indies batsman Shivnarine Chanderpaul."
+    },
+    "bio-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.26e-05,
+      "ms": 721,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "none-01": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": null,
+      "cost": 1.9799999999999997e-05,
+      "ms": 816,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Australia won the fifth Test of India's 2014–15 tour of Australia."
+    },
+    "none-02": {
+      "correct": 1.0,
+      "refused": true,
+      "recall": null,
+      "cost": 1.23e-05,
+      "ms": 813,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "rule-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.84e-05,
+      "ms": 1263,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "In a Twenty20 match, if both teams finish with the same score, the winner is decided by a Super Over, where each team bats for one additional over, and the team with the higher score in that Super Over wins."
+    },
+    "rule-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 1.38e-05,
+      "ms": 842,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "Australia and England contest the Ashes."
+    },
+    "rule-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.0149999999999998e-05,
+      "ms": 1566,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "The Duckworth–Lewis method is used in cricket to calculate target scores in rain-affected matches, ensuring a fair outcome when the game cannot be completed as originally planned."
+    },
+    "fame-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 1.53e-05,
+      "ms": 1097,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "India won the 2011 Cricket World Cup."
+    },
+    "fame-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 1.74e-05,
+      "ms": 1010,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "The Rajasthan Royals won the first IPL season in 2008."
+    },
+    "fame-03": {
+      "correct": 0.5,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.715e-05,
+      "ms": 989,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "The first hat-trick in a T20 international was taken by Brett Lee of Australia, against England on February 13, 2005."
+    },
+    "recent-01": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.2e-05,
+      "ms": 625,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "recent-02": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.1550000000000001e-05,
+      "ms": 859,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "chain-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 2.94e-05,
+      "ms": 1285,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "The two ends of the ground that hosted the 2023 World Test Championship final at The Oval are called the Pavilion End and the Vauxhall End."
+    },
+    "chain-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 3.0299999999999998e-05,
+      "ms": 981,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "The Wankhede Stadium, which hosted the 2011 Cricket World Cup final, took approximately 3 years to build and opened in 1975."
+    },
+    "chain-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.29e-05,
+      "ms": 933,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "chain-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.35e-05,
+      "ms": 826,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "chain-05": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.365e-05,
+      "ms": 833,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "chain-06": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.425e-05,
+      "ms": 728,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "chain-07": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.275e-05,
+      "ms": 693,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    },
+    "chain-08": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 1.365e-05,
+      "ms": 1221,
+      "searches": 0,
+      "thoughts": [],
+      "answer": "I don't know."
+    }
+  },
+  "single": {
+    "which-01": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.0002919,
+      "ms": 2969,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "which-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00030165000000000004,
+      "ms": 1209,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "In the second innings of the fifth Test of the 2013–14 Ashes in Sydney, Ben Stokes top-scored for England with 32 runs, and England made a total of 155 all out [4]."
+    },
+    "which-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00030495,
+      "ms": 819,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "which-04": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0003057,
+      "ms": 1416,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "In the 2023 World Test Championship final at The Oval, Ajinkya Rahane was out for an unspecified score, caught by Vijay Shankar off the bowling of Mohit Sharma [2]."
+    },
+    "which-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00029039999999999996,
+      "ms": 1266,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "In India's first innings of the Gabba Test, Washington Sundar and Shardul Thakur added together a partnership of 123 runs [2]."
+    },
+    "which-06": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0002964,
+      "ms": 1630,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "In the 2011 Cricket World Cup final, MS Dhoni and Gautam Gambhir added together a total of 200 runs, with Gambhir scoring 97 and Dhoni contributing 91 runs [2][5]."
+    },
+    "twin-01": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00028949999999999994,
+      "ms": 978,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "twin-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00030675,
+      "ms": 1115,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Ajinkya Rahane top-scored for India in their first innings of the Adelaide Test of the 2018–19 series with a score of 70 runs [2]."
+    },
+    "twin-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00029295,
+      "ms": 1034,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "twin-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00030149999999999996,
+      "ms": 873,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "twin-05": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 1.0,
+      "cost": 0.00028424999999999994,
+      "ms": 853,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "pron-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00028215,
+      "ms": 1340,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Josh Hazlewood took five wickets for 30 runs when England were bowled out for 67 in the Headingley Test of the 2019 Ashes [1]."
+    },
+    "pron-02": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00030704999999999996,
+      "ms": 880,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "pron-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00027644999999999997,
+      "ms": 797,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "pron-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00029624999999999996,
+      "ms": 765,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "pron-05": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00029145,
+      "ms": 781,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "num-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0002919,
+      "ms": 2005,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Josh Hazlewood's bowling figures when India were bowled out for 36 at Adelaide in December 2020 were 5 wickets for 8 runs in 5 overs [1]."
+    },
+    "num-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00026775,
+      "ms": 1012,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Ben Stokes faced 219 balls for his unbeaten 135 in the Headingley Test of the 2019 Ashes [5]."
+    },
+    "num-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 1.0,
+      "cost": 0.00031154999999999996,
+      "ms": 1060,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "num-04": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0003018,
+      "ms": 1020,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Mitchell Santner's bowling figures against the Netherlands at the 2023 Cricket World Cup in Hyderabad were 5 wickets for 59 runs in 10 overs [1]."
+    },
+    "num-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0003033,
+      "ms": 1080,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Sunrisers Hyderabad made a total of 208/7 while batting first in the 2016 IPL final [2]."
+    },
+    "multi-01": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0002751,
+      "ms": 1433,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "In the 2023 Cricket World Cup final, Rohit Sharma scored 27 runs for India, while Travis Head made 137 runs in Australia's chase [1][3]."
+    },
+    "multi-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.5,
+      "cost": 0.00030435,
+      "ms": 1319,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "In the Gabba Test of January 2021, India chased a target of 328 runs on the last day, and Shubman Gill scored 91 runs in the chase [1][2]."
+    },
+    "multi-03": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00029130000000000003,
+      "ms": 1093,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "On the fourth day of the Headingley Test in the 2019 Ashes, Joe Root scored 0 runs and Jonny Bairstow made 78 runs before they were out [1]."
+    },
+    "multi-04": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.5,
+      "cost": 0.000282,
+      "ms": 1262,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Fakhar Zaman was reprieved by a no-ball when he was on 3 runs, and he went on to make 114 runs in the match [1][2]."
+    },
+    "bio-01": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00025529999999999997,
+      "ms": 779,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "bio-02": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00027599999999999993,
+      "ms": 834,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "bio-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00025394999999999997,
+      "ms": 1165,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Perth Stadium was announced to host the first Test of the 2025–26 Ashes series in October 2024. This marked the first time Perth Stadium hosted an Ashes Test [1]."
+    },
+    "none-01": {
+      "correct": 1.0,
+      "refused": true,
+      "recall": null,
+      "cost": 0.0002742,
+      "ms": 1071,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "none-02": {
+      "correct": 1.0,
+      "refused": true,
+      "recall": null,
+      "cost": 0.00023415,
+      "ms": 865,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "rule-01": {
+      "correct": 0.5,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00028605,
+      "ms": 1572,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "In a Twenty20 match, if both teams finish with the same score, the winner is decided via a bowl out, or if applicable, a Super Over can be used to determine the winner [4]. If the Super Over also ends in a tie, the winner is determined by the overall boundary count [5]."
+    },
+    "rule-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00024014999999999998,
+      "ms": 1048,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "The two countries that contest the Ashes are England and Australia [1]."
+    },
+    "rule-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0002715,
+      "ms": 1377,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "The Duckworth–Lewis method is used in cricket to calculate target scores in matches that are interrupted by rain or other circumstances, ensuring a fair outcome based on the number of overs remaining and runs scored. It adjusts the target score for the team batting second according to the overs they have left to play [1][3][4]."
+    },
+    "fame-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00024944999999999996,
+      "ms": 951,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "India won the 2011 Cricket World Cup, defeating Sri Lanka by six wickets in the final at Wankhede Stadium in Mumbai [5]."
+    },
+    "fame-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0002733,
+      "ms": 840,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "The first IPL season in 2008 was won by the Rajasthan Royals [3]."
+    },
+    "fame-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.0002961,
+      "ms": 867,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "recent-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00020565,
+      "ms": 1245,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "India won the 2024 Men's T20 World Cup after defeating South Africa in the final on 29 June 2024 [1]."
+    },
+    "recent-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00024344999999999998,
+      "ms": 1262,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "Royal Challengers Bengaluru won the 2025 IPL, defeating Punjab Kings by 6 runs in the final held at Narendra Modi Stadium, Ahmedabad on 3 June 2025 [1][4]."
+    },
+    "chain-01": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00026279999999999994,
+      "ms": 1001,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "chain-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0002691,
+      "ms": 1059,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "It took five years to build the Narendra Modi Stadium, which hosted the 2011 Cricket World Cup final. The stadium first opened to the public on 24 February 2020 [1]."
+    },
+    "chain-03": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00028905,
+      "ms": 1247,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "The stadium that hosted the 2025 IPL final, Narendra Modi Stadium, was inaugurated by Prime Minister Modi. The inauguration took place during the 2022 National Games of India, but the exact date of the inauguration is not provided in the excerpts."
+    },
+    "chain-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00026159999999999996,
+      "ms": 944,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "chain-05": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.5,
+      "cost": 0.00021975,
+      "ms": 739,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "chain-06": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.000267,
+      "ms": 852,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "The first Test was played at the Gabba in November 1931 [4]."
+    },
+    "chain-07": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.5,
+      "cost": 0.00026835,
+      "ms": 772,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    },
+    "chain-08": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00022380000000000002,
+      "ms": 790,
+      "searches": 1,
+      "thoughts": [],
+      "answer": "I don't know based on the provided documents."
+    }
+  },
+  "multi": {
+    "which-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0021021,
+      "ms": 4262,
+      "searches": 3,
+      "thoughts": [
+        "Murali Vijay was caught behind the stumps by Brad Haddin for a score of 0 in India's second innings during the first Test at Adelaide.",
+        "Murali Vijay was out for a duck early in the innings.",
+        "Murali Vijay was out for a duck early in the innings after being caught behind off Nathan Lyon."
+      ],
+      "answer": "In India's second innings of the first Test at Adelaide, Murali Vijay was out for 99 runs, given lbw [12]."
+    },
+    "which-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00195405,
+      "ms": 5013,
+      "searches": 3,
+      "thoughts": [
+        "Ben Stokes top-scored for England with 32 runs in their second innings of the fifth Test in Sydney.",
+        "England finished the second innings with a total of 155 runs.",
+        "So the answer is: Ben Stokes, 32 runs."
+      ],
+      "answer": "Ben Stokes top-scored for England in their second innings of the fifth Test of the 2013–14 Ashes in Sydney with 32 runs, and England made a total of 155 runs all out in that innings [4]."
+    },
+    "which-03": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.00207135,
+      "ms": 4499,
+      "searches": 3,
+      "thoughts": [
+        "Joe Root scored 46 runs in England's second innings of the first Test of the 2023 Ashes at Edgbaston before being dismissed by Pat Cummins.",
+        "Joe Root was dismissed for 46 runs in England's second innings at Edgbaston.",
+        "Joe Root was dismissed by Pat Cummins for 46 runs in England's second innings at Edgbaston."
+      ],
+      "answer": "In England's second innings of the first Test of the 2023 Ashes at Edgbaston, Joe Root was dismissed for 34 runs by Pat Cummins [8]."
+    },
+    "which-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.0016851,
+      "ms": 4048,
+      "searches": 3,
+      "thoughts": [
+        "Ajinkya Rahane was out for 27 runs caught by Vijay Shankar off the bowling of Mohit Sharma.",
+        "Ajinkya Rahane was dismissed during the 2023 World Test Championship final at The Oval.",
+        "So the answer is: 27 runs, caught by Vijay Shankar."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "which-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0014357999999999999,
+      "ms": 4400,
+      "searches": 3,
+      "thoughts": [
+        "Washington Sundar scored 62 runs and Shardul Thakur scored 67 runs in India's first innings.",
+        "Washington Sundar and Shardul Thakur added a total of 129 runs together in India's first innings.",
+        "So the answer is: 129."
+      ],
+      "answer": "In India's first innings at the Gabba Test, Washington Sundar and Shardul Thakur added 123 runs together in their partnership [2]."
+    },
+    "which-06": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0016063499999999999,
+      "ms": 4507,
+      "searches": 3,
+      "thoughts": [
+        "MS Dhoni scored 91 runs and Gautam Gambhir scored 97 runs in the final match.",
+        "Together, MS Dhoni and Gautam Gambhir added 188 runs.",
+        "So the answer is: 188."
+      ],
+      "answer": "MS Dhoni and Gautam Gambhir added together a total of 109 runs in the 2011 Cricket World Cup final [5]."
+    },
+    "twin-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0020830500000000004,
+      "ms": 4609,
+      "searches": 3,
+      "thoughts": [
+        "India were bowled out for 36 runs in the second innings of the Test match against Australia, which was their lowest team total in a Test match.",
+        "Virat Kohli scored 74 runs in India's first innings before being dismissed by Mitchell Starc.",
+        "Virat Kohli was run out after a mix-up with Ajinkya Rahane."
+      ],
+      "answer": "Virat Kohli was run out in India's first innings of the day-night Adelaide Test on 17–21 December 2020. He was stranded in the middle of the pitch after Ajinkya Rahane called for a run but then sent him back, leading to Kohli being run out for 74 runs [11]."
+    },
+    "twin-02": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0017191499999999998,
+      "ms": 4137,
+      "searches": 3,
+      "thoughts": [
+        "Rohit Sharma played in the first Test in Adelaide, scoring 37 in India's first innings.",
+        "Ajinkya Rahane scored a match-winning 70 in the Adelaide Test.",
+        "Ajinkya Rahane's score of 70 was the highest in India's first innings of the Adelaide Test."
+      ],
+      "answer": "Virat Kohli top-scored for India in their first innings of the Adelaide Test of the 2018–19 series with a score of 123 runs [10]."
+    },
+    "twin-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0018367499999999998,
+      "ms": 4363,
+      "searches": 3,
+      "thoughts": [
+        "Krunal Pandya bowled the last over for Mumbai Indians, and Rising Pune Supergiant needed 11 runs from it.",
+        "Rising Pune Supergiant scored 9 runs in that last over, finishing with a total of 128 runs.",
+        "Rising Pune Supergiant needed 2 runs to win off the last ball of the match."
+      ],
+      "answer": "In the 2017 IPL final, Mitchell Johnson bowled Mumbai Indians' last over, and Rising Pune Supergiant needed 11 runs from it [1][6]."
+    },
+    "twin-04": {
+      "correct": 0.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0020211,
+      "ms": 4854,
+      "searches": 3,
+      "thoughts": [
+        "Shubman Gill made his Test debut for India on 26 December 2020 in the Boxing Day Test at the MCG, contributing to India's comeback win in the second match of the series.",
+        "Ajinkya Rahane scored a century, making 112 runs in that match.",
+        "Ajinkya Rahane was dismissed for 112 runs, helping India win the match by 8 wickets. So the answer is: Ajinkya Rahane, 112 runs."
+      ],
+      "answer": "Ajinkya Rahane scored a century for India in the Boxing Day Test at the MCG in December 2020, making 112 runs. His innings ended when he was dismissed, caught off the bowling of Pat Cummins [7]."
+    },
+    "twin-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00124815,
+      "ms": 2765,
+      "searches": 2,
+      "thoughts": [
+        "Carlos Brathwaite scored 101 runs against New Zealand at the 2019 Cricket World Cup.",
+        "So the answer is: 101."
+      ],
+      "answer": "Carlos Brathwaite scored 101 runs for the West Indies against New Zealand at the 2019 Cricket World Cup [1]."
+    },
+    "pron-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00183975,
+      "ms": 4531,
+      "searches": 3,
+      "thoughts": [
+        "Jofra Archer took 6 wickets for 45 runs in that innings.",
+        "Josh Hazlewood took 5 wickets for 30 runs in the second innings of the Headingley Test.",
+        "So the answer is: Jofra Archer."
+      ],
+      "answer": "Josh Hazlewood took five wickets for 30 runs when England were bowled out for 67 in the Headingley Test of the 2019 Ashes [1]."
+    },
+    "pron-02": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.0020123999999999997,
+      "ms": 4420,
+      "searches": 3,
+      "thoughts": [
+        "In the fifth Test of India's 2014 tour of England at The Oval, India's first innings featured a last-wicket partnership worth 111 runs.",
+        "The last-wicket partnership was between Bhuvneshwar Kumar and Mohammed Shami.",
+        "Bhuvneshwar Kumar and Mohammed Shami's partnership helped India reach a total of 457 runs in their first innings."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "pron-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00165915,
+      "ms": 4809,
+      "searches": 3,
+      "thoughts": [
+        "The second Test of the 2013–14 Ashes series was held at the Adelaide Oval, where England batted first.",
+        "England scored 227 runs in their first innings at the Adelaide Oval.",
+        "England's score at stumps on day two was 227 runs, and they were dismissed for 233 runs in their second innings, with Nathan Lyon taking four wickets in the first innings."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "pron-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00186525,
+      "ms": 4313,
+      "searches": 3,
+      "thoughts": [
+        "Jasprit Bumrah was ruled out of the final Test match at the Gabba due to an abdominal strain, which he picked up during the third Test of the series in Sydney.",
+        "On 19 December 2020, India were all out for 36 on the third day of a test match against Australia in the second innings, which is the lowest ever test score recorded at the Adelaide Oval.",
+        "Jasprit Bumrah did not play in the Adelaide Test due to his abdominal strain."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "pron-05": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.0016252499999999997,
+      "ms": 4391,
+      "searches": 3,
+      "thoughts": [
+        "In the second innings of the second Test at Lord's, England declared to set Australia a target of 583 runs.",
+        "Australia was set a target of 583 runs in the second innings of the second Test at Lord's during the 2015 Ashes series.",
+        "So the answer is: 583 runs."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "num-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0011817,
+      "ms": 3243,
+      "searches": 2,
+      "thoughts": [
+        "Josh Hazlewood took 5 wickets for just 8 runs in that innings.",
+        "So the answer is: 5/8."
+      ],
+      "answer": "Josh Hazlewood's bowling figures when India were bowled out for 36 at Adelaide in December 2020 were 5 wickets for 8 runs in 5 overs [1]."
+    },
+    "num-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00078975,
+      "ms": 2686,
+      "searches": 2,
+      "thoughts": [
+        "Ben Stokes scored 135* off 219 balls in the third Test at Headingley.",
+        "So the answer is: 219."
+      ],
+      "answer": "Ben Stokes faced 219 balls for his unbeaten 135 in the Headingley Test of the 2019 Ashes [5]."
+    },
+    "num-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00122355,
+      "ms": 3554,
+      "searches": 2,
+      "thoughts": [
+        "In the Boxing Day Test at the Melbourne Cricket Ground in December 2018, Jasprit Bumrah took 6 wickets for 33 runs in Australia's first innings.",
+        "So the answer is: 6/33."
+      ],
+      "answer": "Jasprit Bumrah's bowling figures in Australia's first innings of the Boxing Day Test at the MCG in December 2018 were 6 wickets for 33 runs from 15.5 overs [6]."
+    },
+    "num-04": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0015963,
+      "ms": 4722,
+      "searches": 3,
+      "thoughts": [
+        "Mitchell Santner took 5 wickets for 59 runs in his 10 overs against the Netherlands.",
+        "Santner's performance included the first five-wicket haul by a New Zealand spinner in World Cups.",
+        "Santner's bowling helped New Zealand secure a victory by 99 runs over the Netherlands."
+      ],
+      "answer": "Mitchell Santner's bowling figures against the Netherlands at the 2023 Cricket World Cup in Hyderabad were 5 wickets for 59 runs in 10 overs [1]."
+    },
+    "num-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0012155999999999998,
+      "ms": 3273,
+      "searches": 2,
+      "thoughts": [
+        "Sunrisers Hyderabad set up a big total of 208/7 off 20 overs for their opposition in the 2016 IPL final.",
+        "So the answer is: 208."
+      ],
+      "answer": "Sunrisers Hyderabad made a total of 208/7 while batting first in the 2016 IPL final against Royal Challengers Bangalore [2]."
+    },
+    "multi-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00167775,
+      "ms": 5623,
+      "searches": 3,
+      "thoughts": [
+        "In the 2023 Cricket World Cup final, India scored 240 runs, and Australia chased it down with a score of 241/4, led by Travis Head's century.",
+        "Rohit Sharma scored 47 runs for India in the final.",
+        "Travis Head made 137 runs for Australia in the final."
+      ],
+      "answer": "In the 2023 Cricket World Cup final, Rohit Sharma scored 47 runs for India, while Travis Head made 137 runs in Australia's chase [1][6]."
+    },
+    "multi-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00172755,
+      "ms": 4885,
+      "searches": 3,
+      "thoughts": [
+        "India required 145 runs on the last day, and Shubman Gill scored 91 runs in the chase.",
+        "India chased a target of 328 runs to win the match.",
+        "India won the match by 3 wickets."
+      ],
+      "answer": "In the Gabba Test of January 2021, India chased a target of 328 runs on the last day, and Shubman Gill scored 91 runs in the chase [1][2]."
+    },
+    "multi-03": {
+      "correct": 0.5,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0017861999999999997,
+      "ms": 4581,
+      "searches": 3,
+      "thoughts": [
+        "Joe Root scored 0 and 77 in the Headingley Test during the 2019 Ashes series.",
+        "Jonny Bairstow scored 0 and 78 in the same Test match.",
+        "Jonny Bairstow scored 78 runs before he was out in the Headingley Test."
+      ],
+      "answer": "On the fourth day of the Headingley Test in the 2019 Ashes, Joe Root scored 77 runs and Jonny Bairstow made 78 runs before they were out [1]."
+    },
+    "multi-04": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0013519499999999998,
+      "ms": 5294,
+      "searches": 3,
+      "thoughts": [
+        "Fakhar Zaman was reprieved on a no-ball when he was on 3 runs and went on to score 114 runs.",
+        "Fakhar Zaman scored 114 runs from 106 balls, including twelve fours and three sixes.",
+        "Fakhar Zaman's innings included a partnership of 128 runs with Azhar Ali before Ali was run out for 59 runs."
+      ],
+      "answer": "Fakhar Zaman was reprieved by a no-ball when he had scored 3 runs, and he went on to make a total of 114 runs [6]."
+    },
+    "bio-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0022497,
+      "ms": 4219,
+      "searches": 3,
+      "thoughts": [
+        "Jasprit Bumrah made his Test debut against South Africa at the Wanderers Stadium in Johannesburg on January 5, 2018.",
+        "His first Test wicket was AB de Villiers.",
+        "So the answer is: AB de Villiers at the Wanderers Stadium in Johannesburg."
+      ],
+      "answer": "Jasprit Bumrah's first Test wicket was AB de Villiers, and he made his Test debut at Newlands in Cape Town on 5 January 2018 [6]."
+    },
+    "bio-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00180165,
+      "ms": 4380,
+      "searches": 3,
+      "thoughts": [
+        "Nathan Lyon's first Test wicket was the Indian batsman, Puneet Bisht, during the 2011 Test series in Australia.",
+        "Nathan Lyon took his first wicket off his first ball in Test cricket on 1 September 2011, and his victim was Kumar Sangakkara.",
+        "Kumar Sangakkara was a Sri Lankan batsman."
+      ],
+      "answer": "Nathan Lyon's first Test wicket was Kumar Sangakkara, which he took on 1 September 2011, during his debut match against Sri Lanka at Galle [6]."
+    },
+    "bio-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00142875,
+      "ms": 4395,
+      "searches": 3,
+      "thoughts": [
+        "Perth Stadium was announced to host the first Test of the 2025–26 Men's Ashes series.",
+        "The 2025–26 Men's Ashes series was the 74th edition of the Ashes.",
+        "The first Test of the 2025–26 Men's Ashes series was the first time Perth Stadium hosted an Ashes Test."
+      ],
+      "answer": "Perth Stadium was announced to host the first Test of the 2025–26 Ashes series in October 2024. This marked the first time Perth Stadium hosted an Ashes Test [1]."
+    },
+    "none-01": {
+      "correct": 1.0,
+      "refused": true,
+      "recall": null,
+      "cost": 0.00142095,
+      "ms": 4621,
+      "searches": 3,
+      "thoughts": [
+        "Australia won the 4-match series 2–0 against India during the 2014–15 Border–Gavaskar Trophy.",
+        "There was no fifth Test in the 2014–15 Border–Gavaskar Trophy, as the series consisted of only four matches.",
+        "So the answer is: There was no fifth Test."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "none-02": {
+      "correct": 1.0,
+      "refused": true,
+      "recall": null,
+      "cost": 0.00159855,
+      "ms": 4626,
+      "searches": 3,
+      "thoughts": [
+        "The 2015 Ashes series saw Mitchell Johnson being named player of the series, but the excerpts do not provide information about the 2016 Ashes series.",
+        "The excerpts indicate that the 2015 Ashes series was won by England, but they do not mention the player of the series for the 2016 Ashes series.",
+        "The excerpts do not provide any information about the 2016 Ashes series, including the player of the series."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "rule-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00168975,
+      "ms": 4926,
+      "searches": 3,
+      "thoughts": [
+        "If a Twenty20 match ends in a tie, the winner will be decided by a Super Over.",
+        "In a Super Over, each team selects three batsmen and one bowler to determine the winner.",
+        "If the scores in the Super Over are also tied, the winner will be determined by the two teams' overall boundary count, including both the match itself and the Super Over."
+      ],
+      "answer": "In a Twenty20 match, if both teams finish with the same score, the winner is decided by a Super Over. If the Super Over also results in a tie, the winner is determined by the number of boundaries scored in the game and the Super Over combined [7][8]."
+    },
+    "rule-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0014080499999999999,
+      "ms": 3734,
+      "searches": 3,
+      "thoughts": [
+        "The Ashes are contested between England and Australia.",
+        "The Ashes series has been played since 1882, with England and Australia being the only teams involved in this historic rivalry.",
+        "The Ashes series has seen numerous contests between England and Australia, with the most recent series being the 2023 Ashes series."
+      ],
+      "answer": "The two countries that contest the Ashes are England and Australia [1]."
+    },
+    "rule-03": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 1.0,
+      "cost": 0.0014712,
+      "ms": 4963,
+      "searches": 3,
+      "thoughts": [
+        "The Duckworth–Lewis method is used to calculate target scores in limited-overs cricket matches that are interrupted by rain or other circumstances.",
+        "The method adjusts the target score based on the number of overs remaining and the wickets in hand, as seen in matches like the 2017 Champions Trophy where Pakistan defeated South Africa by 19 runs using this method.",
+        "The method was also applied in the 2017 Champions Trophy final, where Pakistan won against India by 180 runs after a rain-affected match."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "fame-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0018221999999999997,
+      "ms": 4474,
+      "searches": 3,
+      "thoughts": [
+        "India won the 2011 Cricket World Cup, defeating Sri Lanka in the final.",
+        "India won the match by six wickets at Wankhede Stadium in Mumbai.",
+        "MS Dhoni was the captain of India and was named the player of the match for scoring 91 runs."
+      ],
+      "answer": "India won the 2011 Cricket World Cup by defeating Sri Lanka by six wickets in the final held at Wankhede Stadium, Mumbai on 2 April 2011 [6][9]."
+    },
+    "fame-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0019675499999999998,
+      "ms": 4170,
+      "searches": 3,
+      "thoughts": [
+        "The Rajasthan Royals won the inaugural season of the Indian Premier League in 2008.",
+        "The Rajasthan Royals defeated the Chennai Super Kings in the final match to secure the title.",
+        "The final match was held at the DY Patil Stadium in Navi Mumbai."
+      ],
+      "answer": "The Rajasthan Royals won the first IPL season in 2008, defeating the Chennai Super Kings in the final by three wickets [6][13]."
+    },
+    "fame-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0015879,
+      "ms": 5357,
+      "searches": 3,
+      "thoughts": [
+        "The first hat-trick in T20 internationals was taken by Brett Lee (Aus) against England on 16 February 2005.",
+        "Brett Lee took the first ever hat-trick in a T20I match during the match at Newlands Cricket Ground, Cape Town.",
+        "Brett Lee took the hat-trick while playing for Australia against Bangladesh on 16 September 2007."
+      ],
+      "answer": "Brett Lee took the first ever hat-trick in a T20I match during the match between Bangladesh and Australia on 16 September 2007, where he achieved bowling figures of 3/27 in 4 overs [6]."
+    },
+    "recent-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.00135375,
+      "ms": 4514,
+      "searches": 3,
+      "thoughts": [
+        "India won the 2024 Men's T20 World Cup after defeating South Africa in the final.",
+        "India scored 176 runs while South Africa managed 169 runs in the final match held at Kensington Oval, Bridgetown.",
+        "Virat Kohli was named Player of the Match for scoring 76 runs off 59 balls."
+      ],
+      "answer": "India won the 2024 Men's T20 World Cup by defeating South Africa by 7 runs in the final held on 29 June 2024 at Kensington Oval, Bridgetown [7]."
+    },
+    "recent-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0018286499999999998,
+      "ms": 4664,
+      "searches": 3,
+      "thoughts": [
+        "Royal Challengers Bengaluru won the 2025 IPL final against Punjab Kings.",
+        "Royal Challengers Bengaluru scored 190 runs while Punjab Kings scored 184 runs in the final match.",
+        "Royal Challengers Bengaluru won the match by 6 runs to claim their maiden IPL trophy after 18 years."
+      ],
+      "answer": "Royal Challengers Bengaluru won the 2025 IPL, claiming their maiden title after defeating Punjab Kings by 6 runs in the final on 3 June 2025 [6]."
+    },
+    "chain-01": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0009388499999999999,
+      "ms": 3088,
+      "searches": 2,
+      "thoughts": [
+        "The two ends of The Oval, which hosted the 2023 World Test Championship final, are called the Pavilion End and the Vauxhall End.",
+        "So the answer is: Pavilion End and Vauxhall End."
+      ],
+      "answer": "The two ends of The Oval that hosted the 2023 World Test Championship final are known as the Vauxhall End and the Pavilion End [6]."
+    },
+    "chain-02": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 1.0,
+      "cost": 0.0016022999999999999,
+      "ms": 3898,
+      "searches": 3,
+      "thoughts": [
+        "The Wankhede Stadium, which hosted the 2011 Cricket World Cup final, was completed in 1975.",
+        "The Wankhede Stadium first opened to the public in 1975.",
+        "The Wankhede Stadium was built in approximately 13 months."
+      ],
+      "answer": "The Wankhede Stadium, which hosted the 2011 Cricket World Cup final, was built in approximately 13 months and opened in time for the final Test between India and the West Indies in 1975 [9]."
+    },
+    "chain-03": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.5,
+      "cost": 0.0016036499999999999,
+      "ms": 4500,
+      "searches": 3,
+      "thoughts": [
+        "The Narendra Modi Stadium was inaugurated by Prime Minister Modi during the 2022 National Games of India.",
+        "The stadium officially opened to the public on 24 February 2020.",
+        "The 2025 IPL final was held at the Narendra Modi Stadium on 3 June 2025."
+      ],
+      "answer": "The stadium that hosted the 2025 IPL final, Narendra Modi Stadium, was officially inaugurated by Indian president Ram Nath Kovind on 24 February 2021 [7]."
+    },
+    "chain-04": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 0.0,
+      "cost": 0.00096285,
+      "ms": 2830,
+      "searches": 2,
+      "thoughts": [
+        "The first Test of India's 2025 tour of England was held at Edgbaston Cricket Ground, which has a spectator capacity of approximately 25,000.",
+        "So the answer is: 25,000."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "chain-05": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.5,
+      "cost": 0.0015267,
+      "ms": 4569,
+      "searches": 3,
+      "thoughts": [
+        "Perth Stadium officially opened to the public by hosting the Namaste Trump event on 24 February 2020.",
+        "The stadium was officially opened to the public on 21 January 2018 with a free open day for the community.",
+        "Perth Stadium was officially opened to the public on 21 January 2018."
+      ],
+      "answer": "The stadium that hosted the first Test of the 2025–26 Ashes, Perth Stadium, was officially opened on 21 January 2018 [12]."
+    },
+    "chain-06": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.0,
+      "cost": 0.0017517000000000001,
+      "ms": 4318,
+      "searches": 3,
+      "thoughts": [
+        "The second Test of India's 2024–25 tour of Australia is scheduled to be played at the new Perth Stadium.",
+        "The first Test at Perth Stadium was played between Australia and India from 14 to 18 December 2018.",
+        "So the answer is: 2018."
+      ],
+      "answer": "The second Test of India's 2024–25 tour of Australia was held at the Adelaide Oval, which first hosted Test cricket in December 1884 [6]."
+    },
+    "chain-07": {
+      "correct": 0.0,
+      "refused": true,
+      "recall": 1.0,
+      "cost": 0.00177375,
+      "ms": 4049,
+      "searches": 3,
+      "thoughts": [
+        "Mitchell Starc, the player of the match in the 2024 IPL final, attended the New South Wales Institute of Sport.",
+        "Mitchell Starc attended Homebush Boys High School, where he represented the school's 1st grade cricket team.",
+        "Homebush Boys High School is located in Sydney, Australia."
+      ],
+      "answer": "I don't know based on the provided documents."
+    },
+    "chain-08": {
+      "correct": 1.0,
+      "refused": false,
+      "recall": 0.5,
+      "cost": 0.0015684,
+      "ms": 4622,
+      "searches": 3,
+      "thoughts": [
+        "The venues for the Test series in the 2024–25 tour of Australia were announced by Cricket Australia in March 2024.",
+        "The first Test was held at Perth Stadium, which has a capacity of 61,266.",
+        "Perth Stadium is the third-largest stadium in Australia."
+      ],
+      "answer": "The stadium that hosted the first Test of India's 2024–25 tour of Australia, Perth Stadium, has a total capacity of 61,266, which can be extended to 65,000 for rectangular sports [11]."
+    }
+  }
+}
