@@ -1,0 +1,4105 @@
+{
+  "routes": {
+    "none": {
+      "which-07": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.3949999999999999e-05,
+        "ms": 1661,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "which-08": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3e-05,
+        "ms": 1602,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "Kane Williamson was dismissed for 41 runs in the 2015 Cricket World Cup final, caught by Mitchell Johnson off the bowling of James Faulkner.",
+        "correct3": 0.0
+      },
+      "which-09": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3e-05,
+        "ms": 2228,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "Yusuf Pathan's bowling figures in the 2008 IPL final against Chennai Super Kings were 3 overs, 22 runs, and 3 wickets.",
+        "correct3": 1.0
+      },
+      "which-10": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.705e-05,
+        "ms": 1685,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "The fifth Test of India's 2021 tour of England, scheduled to start on 10 September 2021, was cancelled due to COVID-19 concerns after a member of the Indian support staff tested positive.",
+        "correct3": 1.0
+      },
+      "twin-06": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.485e-05,
+        "ms": 825,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "twin-07": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.4400000000000001e-05,
+        "ms": 1068,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "twin-08": {
+        "correct": 0.5,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.1049999999999996e-05,
+        "ms": 1572,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "Joe Root scored his first century in Australia during the 2013-14 Ashes series at the Melbourne Cricket Ground (MCG), where he made 134 runs.",
+        "correct3": 0.5
+      },
+      "pron-06": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.495e-05,
+        "ms": 1025,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "In the fourth Test of the 2013–14 Ashes at Melbourne, Kevin Pietersen top-scored for England with 149 runs, and England's total was 255.",
+        "correct3": 0.0
+      },
+      "pron-07": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.21e-05,
+        "ms": 1518,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "In the first Test of the 2013 Ashes at Trent Bridge, Australia's record tenth-wicket stand gave them a first-innings lead of 115 runs.",
+        "correct3": 0.0
+      },
+      "pron-08": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.84e-05,
+        "ms": 1577,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "In the first Test of the 2015 Ashes at Cardiff, the eighth-wicket pair was Mitchell Starc and Peter Nevill, who put on 72 runs. The stand was broken by Stuart Broad.",
+        "correct3": 0.0
+      },
+      "num-06": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.365e-05,
+        "ms": 1145,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "num-07": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.3949999999999999e-05,
+        "ms": 749,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "num-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 2.5049999999999996e-05,
+        "ms": 1134,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "Gautam Gambhir scored 75 runs off 54 balls in the 2007 World Twenty20 final.",
+        "correct3": 1.0
+      },
+      "multi-05": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.4099999999999999e-05,
+        "ms": 1263,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "multi-06": {
+        "correct": 0.5,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.825e-05,
+        "ms": 1314,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "In the 2019 Cricket World Cup final, Jos Buttler ran out Martin Guptill on the last ball of the Super Over. England hit 26 boundaries, while New Zealand hit 17 boundaries.",
+        "correct3": 0.5
+      },
+      "multi-07": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.575e-05,
+        "ms": 830,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "bio-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 2.16e-05,
+        "ms": 1006,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "The first ever day/night Test match was hosted at the Adelaide Oval between Australia and New Zealand.",
+        "correct3": 1.0
+      },
+      "bio-05": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 2.4599999999999998e-05,
+        "ms": 1268,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "Joe Root scored his maiden Test century at the WACA Ground in Perth, Australia, where he made 103 runs.",
+        "correct3": 0.0
+      },
+      "none-03": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": null,
+        "cost": 2.2049999999999997e-05,
+        "ms": 1060,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "India lost to Pakistan in the 2017 ICC Champions Trophy final. Pakistan won by 180 runs.",
+        "correct3": 0.0
+      },
+      "none-04": {
+        "correct": 1.0,
+        "refused": true,
+        "recall": null,
+        "cost": 1.38e-05,
+        "ms": 1111,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 1.0
+      },
+      "rule-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 1.725e-05,
+        "ms": 1701,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "The London ground known as the home of cricket is Lord's.",
+        "correct3": 1.0
+      },
+      "rule-05": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 1.755e-05,
+        "ms": 1100,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "Each team bats for 50 overs in a One Day International.",
+        "correct3": 1.0
+      },
+      "fame-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 2.175e-05,
+        "ms": 1275,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "India won the first World Twenty20 in 2007, beating Pakistan in the final.",
+        "correct3": 1.0
+      },
+      "fame-05": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.3e-05,
+        "ms": 1429,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "The record for the highest individual score in a Cricket World Cup match is held by Martin Guptill, who scored 237 not out against West Indies in the 2015 World Cup.",
+        "correct3": 1.0
+      },
+      "recent-03": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.185e-05,
+        "ms": 788,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "recent-04": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.1550000000000001e-05,
+        "ms": 921,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "chain-09": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.29e-05,
+        "ms": 1409,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "chain-10": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.4099999999999999e-05,
+        "ms": 944,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      },
+      "chain-11": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3.1200000000000006e-05,
+        "ms": 1135,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "The ground that hosted the first Test of India's 2021 tour of England is Trent Bridge, which was first opened by the Nottingham Cricket Club in 1841.",
+        "correct3": 1.0
+      },
+      "chain-12": {
+        "correct": 0.5,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 3e-05,
+        "ms": 1123,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "The ground that hosted the fifth Test of the 2013–14 Ashes was called the Sydney Cricket Ground (SCG) when it first opened.",
+        "correct3": 0.5
+      },
+      "chain-13": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 2.85e-05,
+        "ms": 1216,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "The player of the match in the 2019 IPL final was Ben Stokes, and he made his first-class debut against the England Lions.",
+        "correct3": 0.0
+      },
+      "chain-14": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 1.275e-05,
+        "ms": 936,
+        "searches": 0,
+        "thoughts": [],
+        "added": [],
+        "answer": "I don't know.",
+        "correct3": 0.0
+      }
+    },
+    "single": {
+      "which-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00134205,
+        "ms": 8542,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2025_champions_trophy_final::s008::00",
+            "2025_champions_trophy_final::s009::00",
+            "2025_champions_trophy_final::s000::00",
+            "2025_champions_trophy_final::s009::05",
+            "2025_champions_trophy_final::s009::02"
+          ]
+        ],
+        "answer": "In the 2025 Champions Trophy final, India's opening partnership between Rohit Sharma and Shubman Gill was 105 runs [1].",
+        "correct3": 1.0
+      },
+      "which-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0013191,
+        "ms": 3992,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2015_cricket_world_cup_final::s006::03",
+            "2015_cricket_world_cup_final::s006::00",
+            "2015_cricket_world_cup_final::s006::02",
+            "2015_cricket_world_cup_final::s000::00",
+            "2019_cricket_world_cup_final::s003::00"
+          ]
+        ],
+        "answer": "In the 2015 Cricket World Cup final, Kane Williamson was dismissed caught and bowled by Mitchell Johnson for 12 runs [1][2].",
+        "correct3": 1.0
+      },
+      "which-09": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0012709499999999999,
+        "ms": 4675,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2008_indian_premier_league_final::s000::01",
+            "2008_indian_premier_league::s010::00",
+            "2008_indian_premier_league_final::s000::00",
+            "2008_indian_premier_league_final::s006::01",
+            "2008_indian_premier_league::s000::00"
+          ]
+        ],
+        "answer": "Yusuf Pathan's bowling figures in the 2008 IPL final against Chennai Super Kings were 3 wickets for 22 runs in 4 overs [2].",
+        "correct3": 1.0
+      },
+      "which-10": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0013365,
+        "ms": 6584,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "indian_cricket_team_in_england_in_2021::s000::01",
+            "indian_cricket_team_in_england_in_2021::s007::00",
+            "indian_cricket_team_in_england_in_2021::s000::02",
+            "indian_cricket_team_in_england_in_2021::s000::00",
+            "english_cricket_team_in_india_in_2020-21::s001::00"
+          ]
+        ],
+        "answer": "The fifth Test of India's 2021 tour of England, scheduled to start on 10 September 2021, was cancelled due to positive COVID-19 results in the Indian team, which made them unable to field a side [1]. The match was later rescheduled to be played in July 2022 [2].",
+        "correct3": 1.0
+      },
+      "twin-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0012418499999999999,
+        "ms": 4699,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2025-26_ashes_series::s010::00",
+            "2025-26_ashes_series::s000::00",
+            "2025-26_ashes_series::s006::00",
+            "2021-22_ashes_series::s026::00",
+            "2021-22_ashes_series::s025::00"
+          ]
+        ],
+        "answer": "Travis Head scored 163 runs off 166 balls in Australia's first innings of the fifth Test of the 2025–26 Ashes at Sydney [1].",
+        "correct3": 1.0
+      },
+      "twin-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00136755,
+        "ms": 4285,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2024_mens_t20_world_cup_final::s000::00",
+            "2024_mens_t20_world_cup_final::s007::00",
+            "2024_mens_t20_world_cup_final::s009::00",
+            "2024_mens_t20_world_cup::s024::00",
+            "2024_mens_t20_world_cup_final::s009::02"
+          ]
+        ],
+        "answer": "Virat Kohli scored 76 runs off 59 balls in the 2024 T20 World Cup final against South Africa [1].",
+        "correct3": 1.0
+      },
+      "twin-08": {
+        "correct": 0.5,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00100575,
+        "ms": 4105,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "joe_root::s019::02",
+            "2025-26_ashes_series::s007::01",
+            "joe_root::s014::00",
+            "joe_root::s010::00",
+            "2019_ashes_series::s005::00"
+          ]
+        ],
+        "answer": "Joe Root scored his first century in Australia during the second Test of the 2025–26 Ashes series at the Gabba, Brisbane, where he made 100 runs [2].",
+        "correct3": 0.5
+      },
+      "pron-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0012807,
+        "ms": 4369,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2013-14_ashes_series::s005::00",
+            "2013-14_ashes_series::s005::01",
+            "2013-14_ashes_series::s005::02",
+            "steve_smith_cricketer::s007::03",
+            "2017-18_ashes_series::s006::00"
+          ]
+        ],
+        "answer": "In the fourth Test of the 2013–14 Ashes at Melbourne, Kevin Pietersen top-scored in England's first innings with 71 runs, and England's total was 255 runs [1].",
+        "correct3": 1.0
+      },
+      "pron-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00126705,
+        "ms": 4027,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2013_ashes_series::s003::01",
+            "2013_ashes_series::s003::00",
+            "2013_ashes_series::s000::01",
+            "stuart_broad::s012::00",
+            "2015_ashes_series::s006::00"
+          ]
+        ],
+        "answer": "Australia's record-breaking 10th-wicket stand gave them a 65-run lead by the end of their innings in the first Test of the 2013 Ashes at Trent Bridge [1].",
+        "correct3": 1.0
+      },
+      "pron-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00128505,
+        "ms": 6862,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2015_ashes_series::s003::04",
+            "2015_ashes_series::s003::05",
+            "2015_ashes_series::s003::03",
+            "2015_ashes_series::s003::01",
+            "2015_ashes_series::s003::02"
+          ]
+        ],
+        "answer": "In the first Test of the 2015 Ashes at Cardiff, the eighth-wicket pair that put on 72 runs for Australia was Mitchell Johnson and Mitchell Starc. The stand was broken by Joe Root, who found both their edges to dismiss them [1].",
+        "correct3": 1.0
+      },
+      "num-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0012597,
+        "ms": 4166,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2025-26_ashes_series::s006::00",
+            "mitchell_starc::s015::00",
+            "indian_cricket_team_in_australia_in_2024-25::s009::01",
+            "mitchell_starc::s012::00",
+            "2025-26_ashes_series::s007::00"
+          ]
+        ],
+        "answer": "Mitchell Starc's bowling figures in England's first innings of the Perth Test in November 2025 were 7 wickets for 58 runs in 12.5 overs [1].",
+        "correct3": 1.0
+      },
+      "num-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0013123499999999999,
+        "ms": 4153,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "melbourne_cricket_ground::s014::01",
+            "2025-26_ashes_series::s009::00",
+            "melbourne_cricket_ground::s006::04",
+            "melbourne_cricket_ground::s014::00",
+            "melbourne_cricket_ground::s000::05"
+          ]
+        ],
+        "answer": "Day one of the Boxing Day Test of the 2025–26 Ashes at the MCG had an attendance of 94,199, which is the largest single-day attendance in Test Cricket history [2].",
+        "correct3": 1.0
+      },
+      "num-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.001377,
+        "ms": 4804,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2007_world_twenty20::s017::00",
+            "2007_world_twenty20_final::s006::00",
+            "2007_world_twenty20_final::s005::00",
+            "2007_world_twenty20_final::s006::04",
+            "2007_world_twenty20_final::s006::01"
+          ]
+        ],
+        "answer": "Gautam Gambhir scored 75 runs off 54 balls in the 2007 World Twenty20 final [1].",
+        "correct3": 1.0
+      },
+      "multi-05": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0013254,
+        "ms": 4323,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2024_mens_t20_world_cup_final::s009::00",
+            "2024_mens_t20_world_cup::s024::00",
+            "2024_mens_t20_world_cup_final::s008::00",
+            "2024_mens_t20_world_cup_final::s007::00",
+            "2024_mens_t20_world_cup::s024::01"
+          ]
+        ],
+        "answer": "In the 2024 T20 World Cup final, India made a total of 176 runs. Heinrich Klaasen top-scored for South Africa with 52 runs from 27 balls [1][3].",
+        "correct3": 1.0
+      },
+      "multi-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0011958,
+        "ms": 4380,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2019_cricket_world_cup_final::s009::00",
+            "2019_cricket_world_cup_final::s000::00",
+            "2019_cricket_world_cup_final::s000::01",
+            "jos_buttler::s010::01",
+            "2019_cricket_world_cup_final::s009::01"
+          ]
+        ],
+        "answer": "Jos Buttler ran out Martin Guptill on the last ball of the Super Over. England hit 26 boundaries, while New Zealand hit 17 boundaries [2][4].",
+        "correct3": 1.0
+      },
+      "multi-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0011612999999999999,
+        "ms": 4432,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "indian_cricket_team_in_england_in_2025::s006::00",
+            "indian_cricket_team_in_england_in_2025::s006::01",
+            "shubman_gill::s003::05",
+            "indian_cricket_team_in_australia_in_2020-21::s025::01",
+            "indian_cricket_team_in_england_in_2025::s007::00"
+          ]
+        ],
+        "answer": "In the first Test of India's 2025 tour of England at Headingley, Rishabh Pant became the first Indian wicketkeeper to score centuries in both innings of a Test [2]. Additionally, India's batters set a record by scoring five centuries in a single Test, marking the first occurrence of the losing team achieving this feat [2].",
+        "correct3": 1.0
+      },
+      "bio-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0011565,
+        "ms": 4317,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "adelaide_oval::s012::00",
+            "adelaide_oval::s014::03",
+            "2017-18_ashes_series::s002::00",
+            "the_gabba::s004::00",
+            "narendra_modi_stadium::s000::03"
+          ]
+        ],
+        "answer": "The first ever day/night Test match was hosted at Adelaide Oval between Australia and New Zealand on 27 November 2015 [1].",
+        "correct3": 1.0
+      },
+      "bio-05": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0010636500000000002,
+        "ms": 4922,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "joe_root::s004::00",
+            "2025-26_ashes_series::s007::01",
+            "joe_root::s019::02",
+            "joe_root::s009::00",
+            "joe_root::s006::05"
+          ]
+        ],
+        "answer": "Joe Root scored his maiden Test century at Headingley, making 104 runs off 167 balls [1].",
+        "correct3": 1.0
+      },
+      "none-03": {
+        "correct": 1.0,
+        "refused": true,
+        "recall": null,
+        "cost": 0.0011553,
+        "ms": 3658,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2017_champions_trophy::s000::00",
+            "2017_champions_trophy_final::s000::00",
+            "2017_champions_trophy::s013::00",
+            "2017_champions_trophy_final::s007::01",
+            "2017_champions_trophy_final::s000::01"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 1.0
+      },
+      "none-04": {
+        "correct": 1.0,
+        "refused": true,
+        "recall": null,
+        "cost": 0.00123915,
+        "ms": 3977,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "indian_cricket_team_in_australia_in_2024-25::s000::00",
+            "jasprit_bumrah::s008::01",
+            "jasprit_bumrah::s008::02",
+            "jasprit_bumrah::s006::00",
+            "australian_cricket_team_in_india_in_2016-17::s000::00"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 1.0
+      },
+      "rule-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 0.0012783,
+        "ms": 3539,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "lords::s000::01",
+            "lords::s000::00",
+            "lords::s003::00",
+            "lords::s006::00",
+            "2019_cricket_world_cup::s003::00"
+          ]
+        ],
+        "answer": "Lord's Cricket Ground, located in St John's Wood, City of Westminster, England, is known as the home of cricket [2].",
+        "correct3": 1.0
+      },
+      "rule-05": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 0.00101085,
+        "ms": 4218,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "lords::s014::00",
+            "2019_cricket_world_cup::s017::04",
+            "2019_cricket_world_cup::s017::02",
+            "2023_cricket_world_cup::s003::00",
+            "trent_bridge::s007::00"
+          ]
+        ],
+        "answer": "In a One Day International (ODI), each team bats for 50 overs [4].",
+        "correct3": 1.0
+      },
+      "fame-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.001212,
+        "ms": 3490,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2007_world_twenty20_final::s000::00",
+            "2007_world_twenty20::s000::00",
+            "2007_world_twenty20_final::s001::00",
+            "2007_world_twenty20_final::s005::00",
+            "ms_dhoni::s004::01"
+          ]
+        ],
+        "answer": "India won the first World Twenty20 in 2007, defeating Pakistan in the final by five runs [1].",
+        "correct3": 1.0
+      },
+      "fame-05": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 0.0010899,
+        "ms": 4250,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "glenn_maxwell::s009::01",
+            "glenn_maxwell::s009::02",
+            "2015_cricket_world_cup_final::s002::00",
+            "eden_gardens::s025::02",
+            "2023_cricket_world_cup::s017::01"
+          ]
+        ],
+        "answer": "Glenn Maxwell holds the record for the highest individual score in a Cricket World Cup match with his monumental knock of 201* against Afghanistan in the 2023 Cricket World Cup [1].",
+        "correct3": 0.0
+      },
+      "recent-03": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0012279,
+        "ms": 3644,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2025_world_test_championship_final::s000::00",
+            "2025_world_test_championship_final::s006::01",
+            "2025_world_test_championship_final::s006::00",
+            "2025_world_test_championship_final::s001::00",
+            "2023_world_test_championship_final::s000::00"
+          ]
+        ],
+        "answer": "South Africa won the 2025 World Test Championship final by 5 wickets against Australia [1].",
+        "correct3": 1.0
+      },
+      "recent-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0011450999999999998,
+        "ms": 3827,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2025_champions_trophy_final::s000::00",
+            "2025_champions_trophy::s000::00",
+            "2025_champions_trophy::s032::00",
+            "2025_champions_trophy_final::s010::00",
+            "2025_champions_trophy_final::s009::00"
+          ]
+        ],
+        "answer": "India won the 2025 Champions Trophy by defeating New Zealand in the final [1].",
+        "correct3": 1.0
+      },
+      "chain-09": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.5,
+        "cost": 0.00106335,
+        "ms": 4605,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2024_indian_premier_league_final::s001::00",
+            "2024_indian_premier_league_final::s000::00",
+            "2024_indian_premier_league::s004::00",
+            "2025_indian_premier_league_final::s001::00",
+            "2024_indian_premier_league::s000::00"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 0.0
+      },
+      "chain-10": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.5,
+        "cost": 0.0012495,
+        "ms": 5340,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "perth_stadium::s011::01",
+            "2025-26_ashes_series::s007::00",
+            "sydney_cricket_ground::s017::00",
+            "2025-26_ashes_series::s010::00",
+            "2025-26_ashes_series::s002::00"
+          ]
+        ],
+        "answer": "The Sydney Cricket Ground has a current seating capacity of 48,000 for Test matches as of 2023 [3]. However, the second Test of the 2025–26 Ashes was held at The Gabba, Brisbane, which does not have its crowd capacity mentioned in the provided excerpts. I don't know based on the provided documents.",
+        "correct3": 1.0
+      },
+      "chain-11": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.5,
+        "cost": 0.001293,
+        "ms": 4425,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "indian_cricket_team_in_england_in_2021::s005::00",
+            "indian_cricket_team_in_england_in_2021::s000::00",
+            "indian_cricket_team_in_england_in_2021::s003::00",
+            "indian_cricket_team_in_england_in_2021::s004::00",
+            "narendra_modi_stadium::s000::03"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 0.0
+      },
+      "chain-12": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.5,
+        "cost": 0.0011544,
+        "ms": 4263,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2013-14_ashes_series::s006::02",
+            "2013-14_ashes_series::s006::00",
+            "2013-14_ashes_series::s000::01",
+            "2013_ashes_series::s001::00",
+            "2013-14_ashes_series::s000::00"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 0.0
+      },
+      "chain-13": {
+        "correct": 0.5,
+        "refused": false,
+        "recall": 0.5,
+        "cost": 0.00123705,
+        "ms": 4065,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2019_indian_premier_league_final::s000::00",
+            "2019_indian_premier_league::s000::01",
+            "ms_dhoni::s000::03",
+            "2020_indian_premier_league_final::s000::00",
+            "2018_indian_premier_league_final::s000::00"
+          ]
+        ],
+        "answer": "The player of the match in the 2019 IPL final, Jasprit Bumrah, made his first-class debut for Gujarat. I don't know based on the provided documents.",
+        "correct3": 0.5
+      },
+      "chain-14": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.5,
+        "cost": 0.00116325,
+        "ms": 3926,
+        "searches": 1,
+        "thoughts": [],
+        "added": [
+          [
+            "2025_champions_trophy_final::s000::00",
+            "2025_champions_trophy::s000::00",
+            "2025_champions_trophy_final::s010::00",
+            "2025_champions_trophy_final::s001::00",
+            "2025_champions_trophy_final::s004::00"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 0.0
+      }
+    },
+    "multi": {
+      "which-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0044559,
+        "ms": 18165,
+        "searches": 3,
+        "thoughts": [
+          "Rohit Sharma and Shubman Gill shared a 105-run partnership before Gill was caught out for 31.",
+          "The partnership was crucial in setting the foundation for India's successful chase of 252 runs.",
+          "The opening partnership of 105 runs was the highest for India in the 2025 Champions Trophy final against New Zealand."
+        ],
+        "added": [
+          [
+            "2025_champions_trophy_final::s008::00",
+            "2025_champions_trophy_final::s009::00",
+            "2025_champions_trophy_final::s000::00",
+            "2025_champions_trophy_final::s009::05",
+            "2025_champions_trophy_final::s009::02"
+          ],
+          [
+            "indian_cricket_team_in_australia_in_2020-21::s023::00",
+            "2023_cricket_world_cup_final::s005::00",
+            "english_cricket_team_in_india_in_2023-24::s000::02",
+            "shubman_gill::s003::08"
+          ],
+          [
+            "2015_cricket_world_cup_pool_b::s020::00",
+            "2011_cricket_world_cup_final::s007::02",
+            "2023_world_test_championship_final::s011::01",
+            "indian_cricket_team_in_england_in_2021::s007::01"
+          ]
+        ],
+        "answer": "In the 2025 Champions Trophy final, India's opening partnership between Rohit Sharma and Shubman Gill was 105 runs [1].",
+        "correct3": 1.0
+      },
+      "which-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.002994,
+        "ms": 10500,
+        "searches": 2,
+        "thoughts": [
+          "Kane Williamson was caught and bowled by Mitchell Johnson for 12 runs.",
+          "So the answer is: caught and bowled for 12 runs."
+        ],
+        "added": [
+          [
+            "2015_cricket_world_cup_final::s006::03",
+            "2015_cricket_world_cup_final::s006::00",
+            "2015_cricket_world_cup_final::s006::02",
+            "2015_cricket_world_cup_final::s000::00",
+            "2019_cricket_world_cup_final::s003::00"
+          ],
+          [
+            "2021_mens_t20_world_cup_final::s004::00",
+            "2018_indian_premier_league::s015::00"
+          ]
+        ],
+        "answer": "In the 2015 Cricket World Cup final, Kane Williamson was dismissed caught and bowled by Mitchell Johnson for 12 runs [1][2].",
+        "correct3": 1.0
+      },
+      "which-09": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0028583999999999997,
+        "ms": 12049,
+        "searches": 2,
+        "thoughts": [
+          "Yusuf Pathan took three wickets for 22 runs in 4 overs during the 2008 IPL final against Chennai Super Kings.",
+          "So the answer is: three wickets for 22 runs in 4 overs."
+        ],
+        "added": [
+          [
+            "2008_indian_premier_league_final::s000::01",
+            "2008_indian_premier_league::s010::00",
+            "2008_indian_premier_league_final::s000::00",
+            "2008_indian_premier_league_final::s006::01",
+            "2008_indian_premier_league::s000::00"
+          ],
+          [
+            "2008_indian_premier_league_final::s004::04"
+          ]
+        ],
+        "answer": "Yusuf Pathan's bowling figures in the 2008 IPL final against Chennai Super Kings were 3 wickets for 22 runs in 4 overs [2].",
+        "correct3": 1.0
+      },
+      "which-10": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0041681999999999995,
+        "ms": 18225,
+        "searches": 3,
+        "thoughts": [
+          "On the morning of the scheduled start of the fifth Test of the series, both cricket boards confirmed that the match would not start on 10 September 2021, following positive COVID-19 results in the Indian team.",
+          "The ECB then issued a statement to say that the Test match had been cancelled, as India were unable to field a side.",
+          "In September 2021, the ECB announced that India would play a one-off Test match in 2022 to reschedule the fifth Test."
+        ],
+        "added": [
+          [
+            "indian_cricket_team_in_england_in_2021::s000::01",
+            "indian_cricket_team_in_england_in_2021::s007::00",
+            "indian_cricket_team_in_england_in_2021::s000::02",
+            "indian_cricket_team_in_england_in_2021::s000::00",
+            "english_cricket_team_in_india_in_2020-21::s001::00"
+          ],
+          [
+            "2021_indian_premier_league::s003::01"
+          ],
+          [
+            "indian_cricket_team_in_england_in_2021::s002::00",
+            "2021_world_test_championship_final::s006::00"
+          ]
+        ],
+        "answer": "The fifth Test of India's 2021 tour of England, scheduled to start on 10 September 2021, was cancelled due to positive COVID-19 results in the Indian team, which made them unable to field a side [1]. The match was later rescheduled to be played from 1–5 July 2022 [2].",
+        "correct3": 1.0
+      },
+      "twin-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00275865,
+        "ms": 10985,
+        "searches": 2,
+        "thoughts": [
+          "In Australia's first innings of the fifth Test of the 2025–26 Ashes at Sydney, Travis Head scored 163 runs off 166 balls.",
+          "So the answer is: 163 runs off 166 balls."
+        ],
+        "added": [
+          [
+            "2025-26_ashes_series::s010::00",
+            "2025-26_ashes_series::s000::00",
+            "2025-26_ashes_series::s006::00",
+            "2021-22_ashes_series::s026::00",
+            "2021-22_ashes_series::s025::00"
+          ],
+          []
+        ],
+        "answer": "Travis Head scored 163 runs off 166 balls in Australia's first innings of the fifth Test of the 2025–26 Ashes at Sydney [1].",
+        "correct3": 1.0
+      },
+      "twin-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0030627,
+        "ms": 11310,
+        "searches": 2,
+        "thoughts": [
+          "Virat Kohli scored 76 runs off 59 balls in the 2024 T20 World Cup final against South Africa.",
+          "So the answer is: 76 runs off 59 balls."
+        ],
+        "added": [
+          [
+            "2024_mens_t20_world_cup_final::s000::00",
+            "2024_mens_t20_world_cup_final::s007::00",
+            "2024_mens_t20_world_cup_final::s009::00",
+            "2024_mens_t20_world_cup::s024::00",
+            "2024_mens_t20_world_cup_final::s009::02"
+          ],
+          [
+            "2024_mens_t20_world_cup_final::s010::00"
+          ]
+        ],
+        "answer": "Virat Kohli scored 76 runs off 59 balls in the 2024 T20 World Cup final against South Africa [1].",
+        "correct3": 1.0
+      },
+      "twin-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0038893499999999998,
+        "ms": 14565,
+        "searches": 3,
+        "thoughts": [
+          "Joe Root scored his first Test century in Australia during the second Test of the Ashes series at the Gabba, where he made 100 runs.",
+          "Joe Root scored 138 runs in that match.",
+          "So the answer is: Joe Root scored 138 runs in the second Test of the Ashes series at the Gabba."
+        ],
+        "added": [
+          [
+            "joe_root::s019::02",
+            "2025-26_ashes_series::s007::01",
+            "joe_root::s014::00",
+            "joe_root::s010::00",
+            "2019_ashes_series::s005::00"
+          ],
+          [
+            "2025-26_ashes_series::s007::00",
+            "2017-18_ashes_series::s003::00"
+          ],
+          [
+            "2023_ashes_series::s010::01",
+            "joe_root::s006::06",
+            "joe_root::s013::00",
+            "joe_root::s006::02"
+          ]
+        ],
+        "answer": "Joe Root scored his first century in Australia during the second Test of the 2025–26 Ashes series at The Gabba, Brisbane, where he made 138* runs [2][6].",
+        "correct3": 1.0
+      },
+      "pron-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00286185,
+        "ms": 10699,
+        "searches": 2,
+        "thoughts": [
+          "Kevin Pietersen top-scored for England in their first innings with 71 runs, and England's total was 255.",
+          "So the answer is: Kevin Pietersen, 71 runs, 255."
+        ],
+        "added": [
+          [
+            "2013-14_ashes_series::s005::00",
+            "2013-14_ashes_series::s005::01",
+            "2013-14_ashes_series::s005::02",
+            "steve_smith_cricketer::s007::03",
+            "2017-18_ashes_series::s006::00"
+          ],
+          [
+            "edgbaston_cricket_ground::s010::00",
+            "indian_cricket_team_in_england_in_2011::s014::00",
+            "english_cricket_team_in_india_in_2012-13::s010::00"
+          ]
+        ],
+        "answer": "In the fourth Test of the 2013–14 Ashes at Melbourne, Kevin Pietersen top-scored in England's first innings with 71 runs, and England's total was 255 runs [1].",
+        "correct3": 1.0
+      },
+      "pron-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00309315,
+        "ms": 10203,
+        "searches": 2,
+        "thoughts": [
+          "Australia's record-breaking 10th-wicket stand revived the tourists to an unexpected 65-run lead by the end of the innings.",
+          "So the answer is: 65 runs."
+        ],
+        "added": [
+          [
+            "2013_ashes_series::s003::01",
+            "2013_ashes_series::s003::00",
+            "2013_ashes_series::s000::01",
+            "stuart_broad::s012::00",
+            "2015_ashes_series::s006::00"
+          ],
+          [
+            "2015_ashes_series::s005::01",
+            "2010-11_ashes_series::s004::03",
+            "headingley_cricket_ground::s008::01",
+            "trent_bridge::s006::01"
+          ]
+        ],
+        "answer": "Australia's record-breaking 10th-wicket stand gave them a 65-run lead by the end of their innings in the first Test of the 2013 Ashes at Trent Bridge [1].",
+        "correct3": 1.0
+      },
+      "pron-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0031856999999999996,
+        "ms": 11818,
+        "searches": 2,
+        "thoughts": [
+          "Mitchell Johnson and Mitchell Starc shared a 72-run partnership for the eighth wicket before Joe Root's off spin found both their edges.",
+          "So the answer is: Mitchell Johnson and Mitchell Starc; Joe Root broke the stand."
+        ],
+        "added": [
+          [
+            "2015_ashes_series::s003::04",
+            "2015_ashes_series::s003::05",
+            "2015_ashes_series::s003::03",
+            "2015_ashes_series::s003::01",
+            "2015_ashes_series::s003::02"
+          ],
+          [
+            "2015_ashes_series::s003::00",
+            "joe_root::s006::02",
+            "2015_ashes_series::s006::02"
+          ]
+        ],
+        "answer": "In the first Test of the 2015 Ashes at Cardiff, the eighth-wicket pair that put on 72 runs for Australia was Mitchell Johnson and Mitchell Starc. The stand was broken by Joe Root, who found both their edges to leave Australia 169 behind with one wicket in hand [1].",
+        "correct3": 1.0
+      },
+      "num-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0030753,
+        "ms": 11103,
+        "searches": 2,
+        "thoughts": [
+          "Mitchell Starc took 7 wickets for 58 runs in England's first innings.",
+          "So the answer is: 7/58."
+        ],
+        "added": [
+          [
+            "2025-26_ashes_series::s006::00",
+            "mitchell_starc::s015::00",
+            "indian_cricket_team_in_australia_in_2024-25::s009::01",
+            "mitchell_starc::s012::00",
+            "2025-26_ashes_series::s007::00"
+          ],
+          [
+            "2015_ashes_series::s003::01",
+            "mitchell_starc::s007::01",
+            "mitchell_starc::s007::00",
+            "mitchell_starc::s005::01"
+          ]
+        ],
+        "answer": "Mitchell Starc's bowling figures in England's first innings of the Perth Test in November 2025 were 7 wickets for 58 runs in 12.5 overs [1].",
+        "correct3": 1.0
+      },
+      "num-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00442815,
+        "ms": 20718,
+        "searches": 3,
+        "thoughts": [
+          "The Day 1 crowd of 94,199 was the largest in the history of cricket in Australia, beating the previous record of 93,013 at the 2015 Cricket World Cup final.",
+          "The match was between Australia and England at the Melbourne Cricket Ground on 26 December 2025.",
+          "So the answer is: 94,199."
+        ],
+        "added": [
+          [
+            "melbourne_cricket_ground::s014::01",
+            "2025-26_ashes_series::s009::00",
+            "melbourne_cricket_ground::s006::04",
+            "melbourne_cricket_ground::s014::00",
+            "melbourne_cricket_ground::s000::05"
+          ],
+          [
+            "melbourne_cricket_ground::s006::03"
+          ],
+          [
+            "2025-26_ashes_series::s009::01",
+            "melbourne_cricket_ground::s000::03"
+          ]
+        ],
+        "answer": "Day one of the Boxing Day Test of the 2025–26 Ashes at the MCG had an attendance of 94,199, which is the largest single-day attendance in Test Cricket history [2].",
+        "correct3": 1.0
+      },
+      "num-08": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0030261,
+        "ms": 11449,
+        "searches": 2,
+        "thoughts": [
+          "Gautam Gambhir scored 75 runs off 54 balls in the 2007 World Twenty20 final.",
+          "So the answer is: 75 runs off 54 balls."
+        ],
+        "added": [
+          [
+            "2007_world_twenty20::s017::00",
+            "2007_world_twenty20_final::s006::00",
+            "2007_world_twenty20_final::s005::00",
+            "2007_world_twenty20_final::s006::04",
+            "2007_world_twenty20_final::s006::01"
+          ],
+          [
+            "2007_world_twenty20_final::s005::01"
+          ]
+        ],
+        "answer": "Gautam Gambhir scored 75 runs off 54 balls in the 2007 World Twenty20 final [1].",
+        "correct3": 1.0
+      },
+      "multi-05": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0028615499999999996,
+        "ms": 10729,
+        "searches": 2,
+        "thoughts": [
+          "India made a total of 176 runs, and Heinrich Klaasen top-scored for South Africa with 52 runs.",
+          "So the answer is: India made 176 runs, and Heinrich Klaasen top-scored for South Africa with 52 runs."
+        ],
+        "added": [
+          [
+            "2024_mens_t20_world_cup_final::s009::00",
+            "2024_mens_t20_world_cup::s024::00",
+            "2024_mens_t20_world_cup_final::s008::00",
+            "2024_mens_t20_world_cup_final::s007::00",
+            "2024_mens_t20_world_cup::s024::01"
+          ],
+          [
+            "2023_cricket_world_cup_group_stage::s023::00"
+          ]
+        ],
+        "answer": "In the 2024 T20 World Cup final, India made a total of 176 runs. Heinrich Klaasen top-scored for South Africa with 52 runs from 27 balls [1][3].",
+        "correct3": 1.0
+      },
+      "multi-06": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0028765500000000003,
+        "ms": 12832,
+        "searches": 2,
+        "thoughts": [
+          "Jos Buttler completed the run out of Martin Guptill on the last ball of the Super Over, and England scored 26 boundaries while New Zealand scored 17.",
+          "So the answer is: Jos Buttler ran out Martin Guptill, England hit 26 boundaries, and New Zealand hit 17 boundaries."
+        ],
+        "added": [
+          [
+            "2019_cricket_world_cup_final::s009::00",
+            "2019_cricket_world_cup_final::s000::00",
+            "2019_cricket_world_cup_final::s000::01",
+            "jos_buttler::s010::01",
+            "2019_cricket_world_cup_final::s009::01"
+          ],
+          [
+            "2019_cricket_world_cup_final::s010::00"
+          ]
+        ],
+        "answer": "Jos Buttler ran out Martin Guptill on the last ball of the Super Over. England hit 26 boundaries, while New Zealand hit 17 boundaries [2][4].",
+        "correct3": 1.0
+      },
+      "multi-07": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0027633,
+        "ms": 10823,
+        "searches": 2,
+        "thoughts": [
+          "Rishabh Pant became the first Indian wicketkeeper to score centuries in both innings of a Test, and five centuries were scored by Indian batsmen for the first time in a single Test.",
+          "So the answer is: Rishabh Pant became the first Indian wicketkeeper to score centuries in both innings of a Test, and five centuries were scored by Indian batsmen for the first time in a single Test."
+        ],
+        "added": [
+          [
+            "indian_cricket_team_in_england_in_2025::s006::00",
+            "indian_cricket_team_in_england_in_2025::s006::01",
+            "shubman_gill::s003::05",
+            "indian_cricket_team_in_australia_in_2020-21::s025::01",
+            "indian_cricket_team_in_england_in_2025::s007::00"
+          ],
+          [
+            "indian_cricket_team_in_england_in_2025::s009::00",
+            "indian_cricket_team_in_england_in_2018::s013::01",
+            "english_cricket_team_in_india_in_2020-21::s006::00"
+          ]
+        ],
+        "answer": "In the first Test of India's 2025 tour of England at Headingley, Rishabh Pant became the first Indian wicketkeeper to score centuries in both innings of a Test. Additionally, India's batters set a record by scoring five centuries in a single Test for the first time, which was also the first occurrence of the losing team scoring five centuries in a Test [1][2].",
+        "correct3": 1.0
+      },
+      "bio-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0028189499999999998,
+        "ms": 10521,
+        "searches": 2,
+        "thoughts": [
+          "The first ever day/night Test match was hosted at Adelaide Oval, where Australia played against New Zealand on 27 November 2015.",
+          "So the answer is: Adelaide Oval, Australia vs New Zealand."
+        ],
+        "added": [
+          [
+            "adelaide_oval::s012::00",
+            "adelaide_oval::s014::03",
+            "2017-18_ashes_series::s002::00",
+            "the_gabba::s004::00",
+            "narendra_modi_stadium::s000::03"
+          ],
+          [
+            "steve_smith_cricketer::s016::00",
+            "mitchell_starc::s007::04"
+          ]
+        ],
+        "answer": "The Adelaide Oval hosted the first ever day/night Test match, which was played between Australia and New Zealand on 27 November 2015 [1].",
+        "correct3": 1.0
+      },
+      "bio-05": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00257085,
+        "ms": 10922,
+        "searches": 2,
+        "thoughts": [
+          "Joe Root scored his maiden Test century at Headingley, making 104 runs off 167 balls.",
+          "So the answer is: Headingley, 104 runs."
+        ],
+        "added": [
+          [
+            "joe_root::s004::00",
+            "2025-26_ashes_series::s007::01",
+            "joe_root::s019::02",
+            "joe_root::s009::00",
+            "joe_root::s006::05"
+          ],
+          [
+            "indian_cricket_team_in_england_in_2018::s007::00",
+            "joe_root::s014::00",
+            "2019_ashes_series::s019::01"
+          ]
+        ],
+        "answer": "Joe Root scored his maiden Test century at Headingley, making 104 runs off 167 balls [1].",
+        "correct3": 1.0
+      },
+      "none-03": {
+        "correct": 1.0,
+        "refused": true,
+        "recall": null,
+        "cost": 0.00389745,
+        "ms": 14621,
+        "searches": 3,
+        "thoughts": [
+          "The 2017 ICC Champions Trophy was won by Pakistan, but there is no mention of a 2018 ICC Champions Trophy final in the excerpts provided.",
+          "The ICC Champions Trophy is a quadrennial tournament, meaning it is held every four years, and the next edition after 2017 was scheduled for 2021.",
+          "The ICC confirmed that the Champions Trophy would be scrapped after the 2017 tournament, indicating there was no 2018 final. So the answer is: No 2018 ICC Champions Trophy final was held."
+        ],
+        "added": [
+          [
+            "2017_champions_trophy::s000::00",
+            "2017_champions_trophy_final::s000::00",
+            "2017_champions_trophy::s013::00",
+            "2017_champions_trophy_final::s007::01",
+            "2017_champions_trophy_final::s000::01"
+          ],
+          [
+            "2017_champions_trophy_final::s007::00"
+          ],
+          [
+            "2025_champions_trophy::s001::00",
+            "2017_champions_trophy::s001::00",
+            "2017_champions_trophy::s002::00",
+            "2025_champions_trophy_final::s001::00"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 1.0
+      },
+      "none-04": {
+        "correct": 1.0,
+        "refused": true,
+        "recall": null,
+        "cost": 0.00289485,
+        "ms": 10011,
+        "searches": 2,
+        "thoughts": [
+          "The 2024–25 Border–Gavaskar Trophy consisted of five Test matches, not six.",
+          "So the answer is: There was no sixth Test in the 2024–25 Border–Gavaskar Trophy."
+        ],
+        "added": [
+          [
+            "indian_cricket_team_in_australia_in_2024-25::s000::00",
+            "jasprit_bumrah::s008::01",
+            "jasprit_bumrah::s008::02",
+            "jasprit_bumrah::s006::00",
+            "australian_cricket_team_in_india_in_2016-17::s000::00"
+          ],
+          [
+            "indian_cricket_team_in_australia_in_2024-25::s004::01",
+            "2023_world_test_championship_final::s001::00"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 1.0
+      },
+      "rule-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 0.004608,
+        "ms": 13912,
+        "searches": 3,
+        "thoughts": [
+          "Lord's Cricket Ground, located in St John's Wood, City of Westminster, is known as the home of cricket.",
+          "Lord's is owned by the Marylebone Cricket Club (MCC).",
+          "Lord's Cricket Ground has a capacity of 31,100 spectators."
+        ],
+        "added": [
+          [
+            "lords::s000::01",
+            "lords::s000::00",
+            "lords::s003::00",
+            "lords::s006::00",
+            "2019_cricket_world_cup::s003::00"
+          ],
+          [
+            "lords::s001::00",
+            "lords::s006::01",
+            "lords::s000::02"
+          ],
+          [
+            "lords::s011::00",
+            "lords::s003::02"
+          ]
+        ],
+        "answer": "Lord's Cricket Ground, located in St John's Wood, City of Westminster, England, is known as the home of cricket [2].",
+        "correct3": 1.0
+      },
+      "rule-05": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.0,
+        "cost": 0.0036813,
+        "ms": 15662,
+        "searches": 3,
+        "thoughts": [
+          "In a One Day International (ODI), each team bats for a maximum of 50 overs.",
+          "The format of ODIs stipulates that each team must complete their innings within these 50 overs.",
+          "The 2023 Cricket World Cup introduced penalties for slow over-rates if teams did not complete their 50 overs in the stipulated time."
+        ],
+        "added": [
+          [
+            "lords::s014::00",
+            "2019_cricket_world_cup::s017::04",
+            "2019_cricket_world_cup::s017::02",
+            "2023_cricket_world_cup::s003::00",
+            "trent_bridge::s007::00"
+          ],
+          [
+            "english_cricket_team_in_india_in_2016-17::s014::00",
+            "english_cricket_team_in_india_in_2016-17::s013::00",
+            "english_cricket_team_in_india_in_2020-21::s012::00",
+            "2023_cricket_world_cup::s016::00",
+            "2019_cricket_world_cup::s020::00"
+          ],
+          [
+            "english_cricket_team_in_india_in_2020-21::s014::00"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 0.0
+      },
+      "fame-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.004053,
+        "ms": 15244,
+        "searches": 3,
+        "thoughts": [
+          "India won the first World Twenty20 in 2007 by defeating Pakistan in the final.",
+          "India won the final by 5 runs at the Wanderers Stadium in Johannesburg.",
+          "The player of the match in the final was Irfan Pathan."
+        ],
+        "added": [
+          [
+            "2007_world_twenty20_final::s000::00",
+            "2007_world_twenty20::s000::00",
+            "2007_world_twenty20_final::s001::00",
+            "2007_world_twenty20_final::s005::00",
+            "ms_dhoni::s004::01"
+          ],
+          [
+            "2007_world_twenty20_final::s005::01",
+            "2007_world_twenty20::s017::00"
+          ],
+          [
+            "2007_world_twenty20::s015::00"
+          ]
+        ],
+        "answer": "India won the first World Twenty20 in 2007, defeating Pakistan in the final by five runs [1].",
+        "correct3": 1.0
+      },
+      "fame-05": {
+        "correct": 0.0,
+        "refused": false,
+        "recall": 0.0,
+        "cost": 0.004103849999999999,
+        "ms": 13731,
+        "searches": 3,
+        "thoughts": [
+          "Glenn Maxwell scored 201* in a Cricket World Cup match, which is the highest individual score by an Australian in a World Cup match.",
+          "Maxwell's score of 201* is also the highest individual score in a Cricket World Cup match overall.",
+          "So the answer is: Glenn Maxwell."
+        ],
+        "added": [
+          [
+            "glenn_maxwell::s009::01",
+            "glenn_maxwell::s009::02",
+            "2015_cricket_world_cup_final::s002::00",
+            "eden_gardens::s025::02",
+            "2023_cricket_world_cup::s017::01"
+          ],
+          [
+            "wankhede_stadium::s013::02",
+            "2023_cricket_world_cup_group_stage::s042::00",
+            "glenn_maxwell::s009::00",
+            "glenn_maxwell::s009::03"
+          ],
+          []
+        ],
+        "answer": "Glenn Maxwell holds the record for the highest individual score in a Cricket World Cup match with his score of 201* against Afghanistan on 7 November 2023 at the Wankhede Stadium in Mumbai [6].",
+        "correct3": 0.0
+      },
+      "recent-03": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.004648799999999999,
+        "ms": 13790,
+        "searches": 3,
+        "thoughts": [
+          "South Africa won the 2025 World Test Championship final by 5 wickets against Australia at Lord's, London.",
+          "Aiden Markram was named Player of the Match for his century in the final.",
+          "This victory marked South Africa's maiden win of the ICC World Test Championship."
+        ],
+        "added": [
+          [
+            "2025_world_test_championship_final::s000::00",
+            "2025_world_test_championship_final::s006::01",
+            "2025_world_test_championship_final::s006::00",
+            "2025_world_test_championship_final::s001::00",
+            "2023_world_test_championship_final::s000::00"
+          ],
+          [
+            "steve_smith_cricketer::s053::00"
+          ],
+          [
+            "2025_world_test_championship_final::s010::00",
+            "2025_world_test_championship_final::s010::12",
+            "2025_world_test_championship_final::s010::11"
+          ]
+        ],
+        "answer": "South Africa won the 2025 World Test Championship final by 5 wickets against Australia at Lord's, London [1].",
+        "correct3": 1.0
+      },
+      "recent-04": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.0040241999999999995,
+        "ms": 14513,
+        "searches": 3,
+        "thoughts": [
+          "India won the 2025 Champions Trophy by defeating New Zealand in the final.",
+          "India chased down New Zealand's score of 251 runs, finishing with 254 runs for the loss of 6 wickets.",
+          "India claimed their victory by 4 wickets, marking their third ICC Champions Trophy title."
+        ],
+        "added": [
+          [
+            "2025_champions_trophy_final::s000::00",
+            "2025_champions_trophy::s000::00",
+            "2025_champions_trophy::s032::00",
+            "2025_champions_trophy_final::s010::00",
+            "2025_champions_trophy_final::s009::00"
+          ],
+          [
+            "2025_champions_trophy_final::s008::00"
+          ],
+          [
+            "2025_champions_trophy_final::s009::03"
+          ]
+        ],
+        "answer": "India won the 2025 Champions Trophy by defeating New Zealand in the final [1].",
+        "correct3": 1.0
+      },
+      "chain-09": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00450855,
+        "ms": 14773,
+        "searches": 3,
+        "thoughts": [
+          "The M. A. Chidambaram Stadium in Chennai was previously known as Chepauk Stadium.",
+          "The stadium was originally named Madras Cricket Club Ground before it was renamed to M. A. Chidambaram Stadium in 1986.",
+          "The stadium was renamed from Madras Cricket Club Ground to M. A. Chidambaram Stadium in 1986."
+        ],
+        "added": [
+          [
+            "2024_indian_premier_league_final::s001::00",
+            "2024_indian_premier_league_final::s000::00",
+            "2024_indian_premier_league::s004::00",
+            "2025_indian_premier_league_final::s001::00",
+            "2024_indian_premier_league::s000::00"
+          ],
+          [
+            "m_a_chidambaram_stadium::s000::01",
+            "m_a_chidambaram_stadium::s000::02",
+            "m_a_chidambaram_stadium::s003::00",
+            "m_a_chidambaram_stadium::s001::00",
+            "m_a_chidambaram_stadium::s002::00"
+          ],
+          [
+            "m_a_chidambaram_stadium::s000::03"
+          ]
+        ],
+        "answer": "The ground that hosted the 2024 IPL final was called the Madras Cricket Club Ground before it was renamed to M. A. Chidambaram Stadium in 1986 [7].",
+        "correct3": 1.0
+      },
+      "chain-10": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00440505,
+        "ms": 15408,
+        "searches": 3,
+        "thoughts": [
+          "The second Test of the 2025–26 Ashes was held at The Gabba, Brisbane.",
+          "The Gabba has a seating capacity of approximately 42,000 for cricket matches.",
+          "For international cricket matches, the capacity of The Gabba is reduced to 36,000."
+        ],
+        "added": [
+          [
+            "perth_stadium::s011::01",
+            "2025-26_ashes_series::s007::00",
+            "sydney_cricket_ground::s017::00",
+            "2025-26_ashes_series::s010::00",
+            "2025-26_ashes_series::s002::00"
+          ],
+          [
+            "2025-26_ashes_series::s007::01",
+            "joe_root::s019::02",
+            "the_gabba::s000::01"
+          ],
+          [
+            "the_gabba::s000::02",
+            "the_gabba::s000::00",
+            "2015_cricket_world_cup::s011::00",
+            "the_gabba::s003::00",
+            "perth_stadium::s007::00"
+          ]
+        ],
+        "answer": "The Gabba, which hosted the second Test of the 2025–26 Ashes, has a reduced capacity of 36,000 for international cricket matches due to new scoreboards and facilities [9].",
+        "correct3": 1.0
+      },
+      "chain-11": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00433935,
+        "ms": 15547,
+        "searches": 3,
+        "thoughts": [
+          "The first Test of India's 2021 tour of England was held at Trent Bridge, Nottingham, which opened in 1841.",
+          "Trent Bridge was first opened by William Clarke, who was also the captain of William Clarke's All-England Eleven.",
+          "William Clarke opened Trent Bridge in the year 1841."
+        ],
+        "added": [
+          [
+            "indian_cricket_team_in_england_in_2021::s005::00",
+            "indian_cricket_team_in_england_in_2021::s000::00",
+            "indian_cricket_team_in_england_in_2021::s003::00",
+            "indian_cricket_team_in_england_in_2021::s004::00",
+            "narendra_modi_stadium::s000::03"
+          ],
+          [
+            "indian_cricket_team_in_england_in_2021::s003::01",
+            "trent_bridge::s001::00",
+            "trent_bridge::s000::01"
+          ],
+          [
+            "trent_bridge::s002::00",
+            "trent_bridge::s000::00",
+            "trent_bridge::s002::01"
+          ]
+        ],
+        "answer": "Trent Bridge was first opened in 1841 by William Clarke, who was the captain of William Clarke's All-England Eleven [7].",
+        "correct3": 1.0
+      },
+      "chain-12": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.00457515,
+        "ms": 15930,
+        "searches": 3,
+        "thoughts": [
+          "The fifth Test of the 2013–14 Ashes was held at the Sydney Cricket Ground, which was originally known as the Sydney Sports Ground when it first opened.",
+          "The Sydney Sports Ground was renamed the Sydney Cricket Ground in 1894.",
+          "The ground was initially referred to as the Garrison Ground when it first opened in 1854."
+        ],
+        "added": [
+          [
+            "2013-14_ashes_series::s006::02",
+            "2013-14_ashes_series::s006::00",
+            "2013-14_ashes_series::s000::01",
+            "2013_ashes_series::s001::00",
+            "2013-14_ashes_series::s000::00"
+          ],
+          [
+            "2013-14_ashes_series::s006::01",
+            "steve_smith_cricketer::s007::03"
+          ],
+          [
+            "sydney_cricket_ground::s002::00",
+            "sydney_cricket_ground::s001::00",
+            "sydney_cricket_ground::s001::01",
+            "sydney_cricket_ground::s002::03",
+            "sydney_cricket_ground::s009::00"
+          ]
+        ],
+        "answer": "The ground that hosted the fifth Test of the 2013–14 Ashes was called the Garrison Ground when it first opened in 1854 [12].",
+        "correct3": 1.0
+      },
+      "chain-13": {
+        "correct": 1.0,
+        "refused": false,
+        "recall": 1.0,
+        "cost": 0.004679399999999999,
+        "ms": 16665,
+        "searches": 3,
+        "thoughts": [
+          "Jasprit Bumrah made his first-class debut for Gujarat in 2013.",
+          "Bumrah made his first-class debut against Vidarbha during the 2013–14 season of the Ranji Trophy.",
+          "Vidarbha is the team against which Jasprit Bumrah made his first-class debut."
+        ],
+        "added": [
+          [
+            "2019_indian_premier_league_final::s000::00",
+            "2019_indian_premier_league::s000::01",
+            "ms_dhoni::s000::03",
+            "2020_indian_premier_league_final::s000::00",
+            "2018_indian_premier_league_final::s000::00"
+          ],
+          [
+            "jasprit_bumrah::s002::00",
+            "jasprit_bumrah::s000::03",
+            "jasprit_bumrah::s002::01",
+            "jasprit_bumrah::s000::02",
+            "jasprit_bumrah::s009::00"
+          ],
+          [
+            "jasprit_bumrah::s009::01"
+          ]
+        ],
+        "answer": "The player of the match in the 2019 IPL final, Jasprit Bumrah, made his first-class debut against Vidarbha during the 2013–14 season of the Ranji Trophy [7].",
+        "correct3": 1.0
+      },
+      "chain-14": {
+        "correct": 0.0,
+        "refused": true,
+        "recall": 0.5,
+        "cost": 0.0030738000000000002,
+        "ms": 9618,
+        "searches": 2,
+        "thoughts": [
+          "Rohit Sharma, the Player of the Match in the 2025 Champions Trophy final, was born in Nagpur.",
+          "So the answer is: Nagpur."
+        ],
+        "added": [
+          [
+            "2025_champions_trophy_final::s000::00",
+            "2025_champions_trophy::s000::00",
+            "2025_champions_trophy_final::s010::00",
+            "2025_champions_trophy_final::s001::00",
+            "2025_champions_trophy_final::s004::00"
+          ],
+          [
+            "2025_champions_trophy::s032::00",
+            "2025_champions_trophy_final::s009::00",
+            "2025_champions_trophy_final::s008::00",
+            "2025_champions_trophy_final::s009::02"
+          ]
+        ],
+        "answer": "I don't know based on the provided documents.",
+        "correct3": 0.0
+      }
+    }
+  },
+  "router": {
+    "which-07": {
+      "route": "multi",
+      "ms": 861,
+      "cost": 4.98e-05
+    },
+    "which-08": {
+      "route": "multi",
+      "ms": 2094,
+      "cost": 4.905e-05
+    },
+    "which-09": {
+      "route": "single",
+      "ms": 842,
+      "cost": 4.905e-05
+    },
+    "which-10": {
+      "route": "single",
+      "ms": 771,
+      "cost": 5.01e-05
+    },
+    "twin-06": {
+      "route": "multi",
+      "ms": 777,
+      "cost": 5.0700000000000006e-05
+    },
+    "twin-07": {
+      "route": "multi",
+      "ms": 1111,
+      "cost": 5.025e-05
+    },
+    "twin-08": {
+      "route": "multi",
+      "ms": 736,
+      "cost": 4.8899999999999996e-05
+    },
+    "pron-06": {
+      "route": "multi",
+      "ms": 747,
+      "cost": 5.1e-05
+    },
+    "pron-07": {
+      "route": "single",
+      "ms": 818,
+      "cost": 5.0549999999999995e-05
+    },
+    "pron-08": {
+      "route": "multi",
+      "ms": 742,
+      "cost": 5.085e-05
+    },
+    "num-06": {
+      "route": "multi",
+      "ms": 853,
+      "cost": 4.95e-05
+    },
+    "num-07": {
+      "route": "multi",
+      "ms": 700,
+      "cost": 4.98e-05
+    },
+    "num-08": {
+      "route": "multi",
+      "ms": 915,
+      "cost": 4.95e-05
+    },
+    "multi-05": {
+      "route": "multi",
+      "ms": 774,
+      "cost": 4.995e-05
+    },
+    "multi-06": {
+      "route": "multi",
+      "ms": 760,
+      "cost": 5.13e-05
+    },
+    "multi-07": {
+      "route": "multi",
+      "ms": 1049,
+      "cost": 5.16e-05
+    },
+    "bio-04": {
+      "route": "multi",
+      "ms": 803,
+      "cost": 4.8450000000000005e-05
+    },
+    "bio-05": {
+      "route": "multi",
+      "ms": 737,
+      "cost": 4.8450000000000005e-05
+    },
+    "none-03": {
+      "route": "single",
+      "ms": 769,
+      "cost": 4.77e-05
+    },
+    "none-04": {
+      "route": "multi",
+      "ms": 708,
+      "cost": 4.965e-05
+    },
+    "rule-04": {
+      "route": "none",
+      "ms": 794,
+      "cost": 4.77e-05
+    },
+    "rule-05": {
+      "route": "none",
+      "ms": 688,
+      "cost": 4.8e-05
+    },
+    "fame-04": {
+      "route": "single",
+      "ms": 1024,
+      "cost": 4.92e-05
+    },
+    "fame-05": {
+      "route": "single",
+      "ms": 838,
+      "cost": 4.8450000000000005e-05
+    },
+    "recent-03": {
+      "route": "single",
+      "ms": 1031,
+      "cost": 4.77e-05
+    },
+    "recent-04": {
+      "route": "single",
+      "ms": 1225,
+      "cost": 4.74e-05
+    },
+    "chain-09": {
+      "route": "multi",
+      "ms": 868,
+      "cost": 4.875e-05
+    },
+    "chain-10": {
+      "route": "multi",
+      "ms": 816,
+      "cost": 4.995e-05
+    },
+    "chain-11": {
+      "route": "multi",
+      "ms": 1118,
+      "cost": 4.965e-05
+    },
+    "chain-12": {
+      "route": "multi",
+      "ms": 1192,
+      "cost": 4.965e-05
+    },
+    "chain-13": {
+      "route": "multi",
+      "ms": 686,
+      "cost": 4.935e-05
+    },
+    "chain-14": {
+      "route": "multi",
+      "ms": 752,
+      "cost": 4.86e-05
+    }
+  },
+  "systems": {
+    "1 vote": {
+      "always_none": {
+        "which-07": {
+          "correct": 0.0,
+          "cost": 1.3949999999999999e-05,
+          "ms": 1661,
+          "route": "none"
+        },
+        "which-08": {
+          "correct": 0.0,
+          "cost": 3e-05,
+          "ms": 1602,
+          "route": "none"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 3e-05,
+          "ms": 2228,
+          "route": "none"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 3.705e-05,
+          "ms": 1685,
+          "route": "none"
+        },
+        "twin-06": {
+          "correct": 0.0,
+          "cost": 1.485e-05,
+          "ms": 825,
+          "route": "none"
+        },
+        "twin-07": {
+          "correct": 0.0,
+          "cost": 1.4400000000000001e-05,
+          "ms": 1068,
+          "route": "none"
+        },
+        "twin-08": {
+          "correct": 0.5,
+          "cost": 3.1049999999999996e-05,
+          "ms": 1572,
+          "route": "none"
+        },
+        "pron-06": {
+          "correct": 0.0,
+          "cost": 3.495e-05,
+          "ms": 1025,
+          "route": "none"
+        },
+        "pron-07": {
+          "correct": 0.0,
+          "cost": 3.21e-05,
+          "ms": 1518,
+          "route": "none"
+        },
+        "pron-08": {
+          "correct": 0.0,
+          "cost": 3.84e-05,
+          "ms": 1577,
+          "route": "none"
+        },
+        "num-06": {
+          "correct": 0.0,
+          "cost": 1.365e-05,
+          "ms": 1145,
+          "route": "none"
+        },
+        "num-07": {
+          "correct": 0.0,
+          "cost": 1.3949999999999999e-05,
+          "ms": 749,
+          "route": "none"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 2.5049999999999996e-05,
+          "ms": 1134,
+          "route": "none"
+        },
+        "multi-05": {
+          "correct": 0.0,
+          "cost": 1.4099999999999999e-05,
+          "ms": 1263,
+          "route": "none"
+        },
+        "multi-06": {
+          "correct": 0.5,
+          "cost": 3.825e-05,
+          "ms": 1314,
+          "route": "none"
+        },
+        "multi-07": {
+          "correct": 0.0,
+          "cost": 1.575e-05,
+          "ms": 830,
+          "route": "none"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 2.16e-05,
+          "ms": 1006,
+          "route": "none"
+        },
+        "bio-05": {
+          "correct": 0.0,
+          "cost": 2.4599999999999998e-05,
+          "ms": 1268,
+          "route": "none"
+        },
+        "none-03": {
+          "correct": 0.0,
+          "cost": 2.2049999999999997e-05,
+          "ms": 1060,
+          "route": "none"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 1.38e-05,
+          "ms": 1111,
+          "route": "none"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 1.725e-05,
+          "ms": 1701,
+          "route": "none"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 1.755e-05,
+          "ms": 1100,
+          "route": "none"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 2.175e-05,
+          "ms": 1275,
+          "route": "none"
+        },
+        "fame-05": {
+          "correct": 1.0,
+          "cost": 3.3e-05,
+          "ms": 1429,
+          "route": "none"
+        },
+        "recent-03": {
+          "correct": 0.0,
+          "cost": 1.185e-05,
+          "ms": 788,
+          "route": "none"
+        },
+        "recent-04": {
+          "correct": 0.0,
+          "cost": 1.1550000000000001e-05,
+          "ms": 921,
+          "route": "none"
+        },
+        "chain-09": {
+          "correct": 0.0,
+          "cost": 1.29e-05,
+          "ms": 1409,
+          "route": "none"
+        },
+        "chain-10": {
+          "correct": 0.0,
+          "cost": 1.4099999999999999e-05,
+          "ms": 944,
+          "route": "none"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 3.1200000000000006e-05,
+          "ms": 1135,
+          "route": "none"
+        },
+        "chain-12": {
+          "correct": 0.5,
+          "cost": 3e-05,
+          "ms": 1123,
+          "route": "none"
+        },
+        "chain-13": {
+          "correct": 0.0,
+          "cost": 2.85e-05,
+          "ms": 1216,
+          "route": "none"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 1.275e-05,
+          "ms": 936,
+          "route": "none"
+        }
+      },
+      "always_single": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.00134205,
+          "ms": 8542,
+          "route": "single"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.0013191,
+          "ms": 3992,
+          "route": "single"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 0.0012709499999999999,
+          "ms": 4675,
+          "route": "single"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 0.0013365,
+          "ms": 6584,
+          "route": "single"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.0012418499999999999,
+          "ms": 4699,
+          "route": "single"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.00136755,
+          "ms": 4285,
+          "route": "single"
+        },
+        "twin-08": {
+          "correct": 0.5,
+          "cost": 0.00100575,
+          "ms": 4105,
+          "route": "single"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.0012807,
+          "ms": 4369,
+          "route": "single"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.00126705,
+          "ms": 4027,
+          "route": "single"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.00128505,
+          "ms": 6862,
+          "route": "single"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0012597,
+          "ms": 4166,
+          "route": "single"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.0013123499999999999,
+          "ms": 4153,
+          "route": "single"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 0.001377,
+          "ms": 4804,
+          "route": "single"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0013254,
+          "ms": 4323,
+          "route": "single"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.0011958,
+          "ms": 4380,
+          "route": "single"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0011612999999999999,
+          "ms": 4432,
+          "route": "single"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 0.0011565,
+          "ms": 4317,
+          "route": "single"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.0010636500000000002,
+          "ms": 4922,
+          "route": "single"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.0011553,
+          "ms": 3658,
+          "route": "single"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 0.00123915,
+          "ms": 3977,
+          "route": "single"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 0.0012783,
+          "ms": 3539,
+          "route": "single"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 0.00101085,
+          "ms": 4218,
+          "route": "single"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 0.001212,
+          "ms": 3490,
+          "route": "single"
+        },
+        "fame-05": {
+          "correct": 0.0,
+          "cost": 0.0010899,
+          "ms": 4250,
+          "route": "single"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.0012279,
+          "ms": 3644,
+          "route": "single"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0011450999999999998,
+          "ms": 3827,
+          "route": "single"
+        },
+        "chain-09": {
+          "correct": 0.0,
+          "cost": 0.00106335,
+          "ms": 4605,
+          "route": "single"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.0012495,
+          "ms": 5340,
+          "route": "single"
+        },
+        "chain-11": {
+          "correct": 0.0,
+          "cost": 0.001293,
+          "ms": 4425,
+          "route": "single"
+        },
+        "chain-12": {
+          "correct": 0.0,
+          "cost": 0.0011544,
+          "ms": 4263,
+          "route": "single"
+        },
+        "chain-13": {
+          "correct": 0.5,
+          "cost": 0.00123705,
+          "ms": 4065,
+          "route": "single"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.00116325,
+          "ms": 3926,
+          "route": "single"
+        }
+      },
+      "always_multi": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.0044559,
+          "ms": 18165,
+          "route": "multi"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.002994,
+          "ms": 10500,
+          "route": "multi"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 0.0028583999999999997,
+          "ms": 12049,
+          "route": "multi"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 0.0041681999999999995,
+          "ms": 18225,
+          "route": "multi"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.00275865,
+          "ms": 10985,
+          "route": "multi"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.0030627,
+          "ms": 11310,
+          "route": "multi"
+        },
+        "twin-08": {
+          "correct": 1.0,
+          "cost": 0.0038893499999999998,
+          "ms": 14565,
+          "route": "multi"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.00286185,
+          "ms": 10699,
+          "route": "multi"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.00309315,
+          "ms": 10203,
+          "route": "multi"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.0031856999999999996,
+          "ms": 11818,
+          "route": "multi"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0030753,
+          "ms": 11103,
+          "route": "multi"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.00442815,
+          "ms": 20718,
+          "route": "multi"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 0.0030261,
+          "ms": 11449,
+          "route": "multi"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0028615499999999996,
+          "ms": 10729,
+          "route": "multi"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.0028765500000000003,
+          "ms": 12832,
+          "route": "multi"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0027633,
+          "ms": 10823,
+          "route": "multi"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 0.0028189499999999998,
+          "ms": 10521,
+          "route": "multi"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.00257085,
+          "ms": 10922,
+          "route": "multi"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.00389745,
+          "ms": 14621,
+          "route": "multi"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 0.00289485,
+          "ms": 10011,
+          "route": "multi"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 0.004608,
+          "ms": 13912,
+          "route": "multi"
+        },
+        "rule-05": {
+          "correct": 0.0,
+          "cost": 0.0036813,
+          "ms": 15662,
+          "route": "multi"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 0.004053,
+          "ms": 15244,
+          "route": "multi"
+        },
+        "fame-05": {
+          "correct": 0.0,
+          "cost": 0.004103849999999999,
+          "ms": 13731,
+          "route": "multi"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.004648799999999999,
+          "ms": 13790,
+          "route": "multi"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0040241999999999995,
+          "ms": 14513,
+          "route": "multi"
+        },
+        "chain-09": {
+          "correct": 1.0,
+          "cost": 0.00450855,
+          "ms": 14773,
+          "route": "multi"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.00440505,
+          "ms": 15408,
+          "route": "multi"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 0.00433935,
+          "ms": 15547,
+          "route": "multi"
+        },
+        "chain-12": {
+          "correct": 1.0,
+          "cost": 0.00457515,
+          "ms": 15930,
+          "route": "multi"
+        },
+        "chain-13": {
+          "correct": 1.0,
+          "cost": 0.004679399999999999,
+          "ms": 16665,
+          "route": "multi"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.0030738000000000002,
+          "ms": 9618,
+          "route": "multi"
+        }
+      },
+      "router": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.0045057,
+          "ms": 19026,
+          "route": "multi"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.0030430500000000003,
+          "ms": 12594,
+          "route": "multi"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 0.0013199999999999998,
+          "ms": 5517,
+          "route": "single"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 0.0013866,
+          "ms": 7355,
+          "route": "single"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.00280935,
+          "ms": 11762,
+          "route": "multi"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.0031129499999999997,
+          "ms": 12421,
+          "route": "multi"
+        },
+        "twin-08": {
+          "correct": 1.0,
+          "cost": 0.00393825,
+          "ms": 15301,
+          "route": "multi"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.00291285,
+          "ms": 11446,
+          "route": "multi"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.0013176,
+          "ms": 4845,
+          "route": "single"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.0032365499999999995,
+          "ms": 12560,
+          "route": "multi"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0031248,
+          "ms": 11956,
+          "route": "multi"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.00447795,
+          "ms": 21418,
+          "route": "multi"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 0.0030756,
+          "ms": 12364,
+          "route": "multi"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0029114999999999996,
+          "ms": 11503,
+          "route": "multi"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.00292785,
+          "ms": 13592,
+          "route": "multi"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0028149,
+          "ms": 11872,
+          "route": "multi"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 0.0028673999999999995,
+          "ms": 11324,
+          "route": "multi"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.0026192999999999998,
+          "ms": 11659,
+          "route": "multi"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.0012029999999999999,
+          "ms": 4427,
+          "route": "single"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 0.0029445,
+          "ms": 10719,
+          "route": "multi"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 6.495e-05,
+          "ms": 2495,
+          "route": "none"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 6.555e-05,
+          "ms": 1788,
+          "route": "none"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 0.0012612,
+          "ms": 4514,
+          "route": "single"
+        },
+        "fame-05": {
+          "correct": 0.0,
+          "cost": 0.00113835,
+          "ms": 5088,
+          "route": "single"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.0012756,
+          "ms": 4675,
+          "route": "single"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0011924999999999998,
+          "ms": 5052,
+          "route": "single"
+        },
+        "chain-09": {
+          "correct": 1.0,
+          "cost": 0.0045573,
+          "ms": 15641,
+          "route": "multi"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.004455,
+          "ms": 16224,
+          "route": "multi"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 0.004389,
+          "ms": 16665,
+          "route": "multi"
+        },
+        "chain-12": {
+          "correct": 1.0,
+          "cost": 0.0046248,
+          "ms": 17122,
+          "route": "multi"
+        },
+        "chain-13": {
+          "correct": 1.0,
+          "cost": 0.0047287499999999994,
+          "ms": 17351,
+          "route": "multi"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.0031224000000000004,
+          "ms": 10370,
+          "route": "multi"
+        }
+      },
+      "perfect": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.00134205,
+          "ms": 8542,
+          "route": "single"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.0013191,
+          "ms": 3992,
+          "route": "single"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 3e-05,
+          "ms": 2228,
+          "route": "none"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 3.705e-05,
+          "ms": 1685,
+          "route": "none"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.0012418499999999999,
+          "ms": 4699,
+          "route": "single"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.00136755,
+          "ms": 4285,
+          "route": "single"
+        },
+        "twin-08": {
+          "correct": 1.0,
+          "cost": 0.0038893499999999998,
+          "ms": 14565,
+          "route": "multi"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.0012807,
+          "ms": 4369,
+          "route": "single"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.00126705,
+          "ms": 4027,
+          "route": "single"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.00128505,
+          "ms": 6862,
+          "route": "single"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0012597,
+          "ms": 4166,
+          "route": "single"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.0013123499999999999,
+          "ms": 4153,
+          "route": "single"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 2.5049999999999996e-05,
+          "ms": 1134,
+          "route": "none"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0013254,
+          "ms": 4323,
+          "route": "single"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.0011958,
+          "ms": 4380,
+          "route": "single"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0011612999999999999,
+          "ms": 4432,
+          "route": "single"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 2.16e-05,
+          "ms": 1006,
+          "route": "none"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.0010636500000000002,
+          "ms": 4922,
+          "route": "single"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.0011553,
+          "ms": 3658,
+          "route": "single"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 1.38e-05,
+          "ms": 1111,
+          "route": "none"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 1.725e-05,
+          "ms": 1701,
+          "route": "none"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 1.755e-05,
+          "ms": 1100,
+          "route": "none"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 2.175e-05,
+          "ms": 1275,
+          "route": "none"
+        },
+        "fame-05": {
+          "correct": 1.0,
+          "cost": 3.3e-05,
+          "ms": 1429,
+          "route": "none"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.0012279,
+          "ms": 3644,
+          "route": "single"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0011450999999999998,
+          "ms": 3827,
+          "route": "single"
+        },
+        "chain-09": {
+          "correct": 1.0,
+          "cost": 0.00450855,
+          "ms": 14773,
+          "route": "multi"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.0012495,
+          "ms": 5340,
+          "route": "single"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 3.1200000000000006e-05,
+          "ms": 1135,
+          "route": "none"
+        },
+        "chain-12": {
+          "correct": 1.0,
+          "cost": 0.00457515,
+          "ms": 15930,
+          "route": "multi"
+        },
+        "chain-13": {
+          "correct": 1.0,
+          "cost": 0.004679399999999999,
+          "ms": 16665,
+          "route": "multi"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.0030738000000000002,
+          "ms": 9618,
+          "route": "multi"
+        }
+      }
+    },
+    "3 votes": {
+      "always_none": {
+        "which-07": {
+          "correct": 0.0,
+          "cost": 1.3949999999999999e-05,
+          "ms": 1661,
+          "route": "none"
+        },
+        "which-08": {
+          "correct": 0.0,
+          "cost": 3e-05,
+          "ms": 1602,
+          "route": "none"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 3e-05,
+          "ms": 2228,
+          "route": "none"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 3.705e-05,
+          "ms": 1685,
+          "route": "none"
+        },
+        "twin-06": {
+          "correct": 0.0,
+          "cost": 1.485e-05,
+          "ms": 825,
+          "route": "none"
+        },
+        "twin-07": {
+          "correct": 0.0,
+          "cost": 1.4400000000000001e-05,
+          "ms": 1068,
+          "route": "none"
+        },
+        "twin-08": {
+          "correct": 0.5,
+          "cost": 3.1049999999999996e-05,
+          "ms": 1572,
+          "route": "none"
+        },
+        "pron-06": {
+          "correct": 0.0,
+          "cost": 3.495e-05,
+          "ms": 1025,
+          "route": "none"
+        },
+        "pron-07": {
+          "correct": 0.0,
+          "cost": 3.21e-05,
+          "ms": 1518,
+          "route": "none"
+        },
+        "pron-08": {
+          "correct": 0.0,
+          "cost": 3.84e-05,
+          "ms": 1577,
+          "route": "none"
+        },
+        "num-06": {
+          "correct": 0.0,
+          "cost": 1.365e-05,
+          "ms": 1145,
+          "route": "none"
+        },
+        "num-07": {
+          "correct": 0.0,
+          "cost": 1.3949999999999999e-05,
+          "ms": 749,
+          "route": "none"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 2.5049999999999996e-05,
+          "ms": 1134,
+          "route": "none"
+        },
+        "multi-05": {
+          "correct": 0.0,
+          "cost": 1.4099999999999999e-05,
+          "ms": 1263,
+          "route": "none"
+        },
+        "multi-06": {
+          "correct": 0.5,
+          "cost": 3.825e-05,
+          "ms": 1314,
+          "route": "none"
+        },
+        "multi-07": {
+          "correct": 0.0,
+          "cost": 1.575e-05,
+          "ms": 830,
+          "route": "none"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 2.16e-05,
+          "ms": 1006,
+          "route": "none"
+        },
+        "bio-05": {
+          "correct": 0.0,
+          "cost": 2.4599999999999998e-05,
+          "ms": 1268,
+          "route": "none"
+        },
+        "none-03": {
+          "correct": 0.0,
+          "cost": 2.2049999999999997e-05,
+          "ms": 1060,
+          "route": "none"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 1.38e-05,
+          "ms": 1111,
+          "route": "none"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 1.725e-05,
+          "ms": 1701,
+          "route": "none"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 1.755e-05,
+          "ms": 1100,
+          "route": "none"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 2.175e-05,
+          "ms": 1275,
+          "route": "none"
+        },
+        "fame-05": {
+          "correct": 1.0,
+          "cost": 3.3e-05,
+          "ms": 1429,
+          "route": "none"
+        },
+        "recent-03": {
+          "correct": 0.0,
+          "cost": 1.185e-05,
+          "ms": 788,
+          "route": "none"
+        },
+        "recent-04": {
+          "correct": 0.0,
+          "cost": 1.1550000000000001e-05,
+          "ms": 921,
+          "route": "none"
+        },
+        "chain-09": {
+          "correct": 0.0,
+          "cost": 1.29e-05,
+          "ms": 1409,
+          "route": "none"
+        },
+        "chain-10": {
+          "correct": 0.0,
+          "cost": 1.4099999999999999e-05,
+          "ms": 944,
+          "route": "none"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 3.1200000000000006e-05,
+          "ms": 1135,
+          "route": "none"
+        },
+        "chain-12": {
+          "correct": 0.5,
+          "cost": 3e-05,
+          "ms": 1123,
+          "route": "none"
+        },
+        "chain-13": {
+          "correct": 0.0,
+          "cost": 2.85e-05,
+          "ms": 1216,
+          "route": "none"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 1.275e-05,
+          "ms": 936,
+          "route": "none"
+        }
+      },
+      "always_single": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.00134205,
+          "ms": 8542,
+          "route": "single"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.0013191,
+          "ms": 3992,
+          "route": "single"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 0.0012709499999999999,
+          "ms": 4675,
+          "route": "single"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 0.0013365,
+          "ms": 6584,
+          "route": "single"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.0012418499999999999,
+          "ms": 4699,
+          "route": "single"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.00136755,
+          "ms": 4285,
+          "route": "single"
+        },
+        "twin-08": {
+          "correct": 0.5,
+          "cost": 0.00100575,
+          "ms": 4105,
+          "route": "single"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.0012807,
+          "ms": 4369,
+          "route": "single"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.00126705,
+          "ms": 4027,
+          "route": "single"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.00128505,
+          "ms": 6862,
+          "route": "single"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0012597,
+          "ms": 4166,
+          "route": "single"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.0013123499999999999,
+          "ms": 4153,
+          "route": "single"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 0.001377,
+          "ms": 4804,
+          "route": "single"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0013254,
+          "ms": 4323,
+          "route": "single"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.0011958,
+          "ms": 4380,
+          "route": "single"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0011612999999999999,
+          "ms": 4432,
+          "route": "single"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 0.0011565,
+          "ms": 4317,
+          "route": "single"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.0010636500000000002,
+          "ms": 4922,
+          "route": "single"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.0011553,
+          "ms": 3658,
+          "route": "single"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 0.00123915,
+          "ms": 3977,
+          "route": "single"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 0.0012783,
+          "ms": 3539,
+          "route": "single"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 0.00101085,
+          "ms": 4218,
+          "route": "single"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 0.001212,
+          "ms": 3490,
+          "route": "single"
+        },
+        "fame-05": {
+          "correct": 0.0,
+          "cost": 0.0010899,
+          "ms": 4250,
+          "route": "single"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.0012279,
+          "ms": 3644,
+          "route": "single"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0011450999999999998,
+          "ms": 3827,
+          "route": "single"
+        },
+        "chain-09": {
+          "correct": 0.0,
+          "cost": 0.00106335,
+          "ms": 4605,
+          "route": "single"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.0012495,
+          "ms": 5340,
+          "route": "single"
+        },
+        "chain-11": {
+          "correct": 0.0,
+          "cost": 0.001293,
+          "ms": 4425,
+          "route": "single"
+        },
+        "chain-12": {
+          "correct": 0.0,
+          "cost": 0.0011544,
+          "ms": 4263,
+          "route": "single"
+        },
+        "chain-13": {
+          "correct": 0.5,
+          "cost": 0.00123705,
+          "ms": 4065,
+          "route": "single"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.00116325,
+          "ms": 3926,
+          "route": "single"
+        }
+      },
+      "always_multi": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.0044559,
+          "ms": 18165,
+          "route": "multi"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.002994,
+          "ms": 10500,
+          "route": "multi"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 0.0028583999999999997,
+          "ms": 12049,
+          "route": "multi"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 0.0041681999999999995,
+          "ms": 18225,
+          "route": "multi"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.00275865,
+          "ms": 10985,
+          "route": "multi"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.0030627,
+          "ms": 11310,
+          "route": "multi"
+        },
+        "twin-08": {
+          "correct": 1.0,
+          "cost": 0.0038893499999999998,
+          "ms": 14565,
+          "route": "multi"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.00286185,
+          "ms": 10699,
+          "route": "multi"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.00309315,
+          "ms": 10203,
+          "route": "multi"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.0031856999999999996,
+          "ms": 11818,
+          "route": "multi"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0030753,
+          "ms": 11103,
+          "route": "multi"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.00442815,
+          "ms": 20718,
+          "route": "multi"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 0.0030261,
+          "ms": 11449,
+          "route": "multi"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0028615499999999996,
+          "ms": 10729,
+          "route": "multi"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.0028765500000000003,
+          "ms": 12832,
+          "route": "multi"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0027633,
+          "ms": 10823,
+          "route": "multi"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 0.0028189499999999998,
+          "ms": 10521,
+          "route": "multi"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.00257085,
+          "ms": 10922,
+          "route": "multi"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.00389745,
+          "ms": 14621,
+          "route": "multi"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 0.00289485,
+          "ms": 10011,
+          "route": "multi"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 0.004608,
+          "ms": 13912,
+          "route": "multi"
+        },
+        "rule-05": {
+          "correct": 0.0,
+          "cost": 0.0036813,
+          "ms": 15662,
+          "route": "multi"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 0.004053,
+          "ms": 15244,
+          "route": "multi"
+        },
+        "fame-05": {
+          "correct": 0.0,
+          "cost": 0.004103849999999999,
+          "ms": 13731,
+          "route": "multi"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.004648799999999999,
+          "ms": 13790,
+          "route": "multi"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0040241999999999995,
+          "ms": 14513,
+          "route": "multi"
+        },
+        "chain-09": {
+          "correct": 1.0,
+          "cost": 0.00450855,
+          "ms": 14773,
+          "route": "multi"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.00440505,
+          "ms": 15408,
+          "route": "multi"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 0.00433935,
+          "ms": 15547,
+          "route": "multi"
+        },
+        "chain-12": {
+          "correct": 1.0,
+          "cost": 0.00457515,
+          "ms": 15930,
+          "route": "multi"
+        },
+        "chain-13": {
+          "correct": 1.0,
+          "cost": 0.004679399999999999,
+          "ms": 16665,
+          "route": "multi"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.0030738000000000002,
+          "ms": 9618,
+          "route": "multi"
+        }
+      },
+      "router": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.0045057,
+          "ms": 19026,
+          "route": "multi"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.0030430500000000003,
+          "ms": 12594,
+          "route": "multi"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 0.0013199999999999998,
+          "ms": 5517,
+          "route": "single"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 0.0013866,
+          "ms": 7355,
+          "route": "single"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.00280935,
+          "ms": 11762,
+          "route": "multi"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.0031129499999999997,
+          "ms": 12421,
+          "route": "multi"
+        },
+        "twin-08": {
+          "correct": 1.0,
+          "cost": 0.00393825,
+          "ms": 15301,
+          "route": "multi"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.00291285,
+          "ms": 11446,
+          "route": "multi"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.0013176,
+          "ms": 4845,
+          "route": "single"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.0032365499999999995,
+          "ms": 12560,
+          "route": "multi"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0031248,
+          "ms": 11956,
+          "route": "multi"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.00447795,
+          "ms": 21418,
+          "route": "multi"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 0.0030756,
+          "ms": 12364,
+          "route": "multi"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0029114999999999996,
+          "ms": 11503,
+          "route": "multi"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.00292785,
+          "ms": 13592,
+          "route": "multi"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0028149,
+          "ms": 11872,
+          "route": "multi"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 0.0028673999999999995,
+          "ms": 11324,
+          "route": "multi"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.0026192999999999998,
+          "ms": 11659,
+          "route": "multi"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.0012029999999999999,
+          "ms": 4427,
+          "route": "single"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 0.0029445,
+          "ms": 10719,
+          "route": "multi"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 6.495e-05,
+          "ms": 2495,
+          "route": "none"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 6.555e-05,
+          "ms": 1788,
+          "route": "none"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 0.0012612,
+          "ms": 4514,
+          "route": "single"
+        },
+        "fame-05": {
+          "correct": 0.0,
+          "cost": 0.00113835,
+          "ms": 5088,
+          "route": "single"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.0012756,
+          "ms": 4675,
+          "route": "single"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0011924999999999998,
+          "ms": 5052,
+          "route": "single"
+        },
+        "chain-09": {
+          "correct": 1.0,
+          "cost": 0.0045573,
+          "ms": 15641,
+          "route": "multi"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.004455,
+          "ms": 16224,
+          "route": "multi"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 0.004389,
+          "ms": 16665,
+          "route": "multi"
+        },
+        "chain-12": {
+          "correct": 1.0,
+          "cost": 0.0046248,
+          "ms": 17122,
+          "route": "multi"
+        },
+        "chain-13": {
+          "correct": 1.0,
+          "cost": 0.0047287499999999994,
+          "ms": 17351,
+          "route": "multi"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.0031224000000000004,
+          "ms": 10370,
+          "route": "multi"
+        }
+      },
+      "perfect": {
+        "which-07": {
+          "correct": 1.0,
+          "cost": 0.00134205,
+          "ms": 8542,
+          "route": "single"
+        },
+        "which-08": {
+          "correct": 1.0,
+          "cost": 0.0013191,
+          "ms": 3992,
+          "route": "single"
+        },
+        "which-09": {
+          "correct": 1.0,
+          "cost": 3e-05,
+          "ms": 2228,
+          "route": "none"
+        },
+        "which-10": {
+          "correct": 1.0,
+          "cost": 3.705e-05,
+          "ms": 1685,
+          "route": "none"
+        },
+        "twin-06": {
+          "correct": 1.0,
+          "cost": 0.0012418499999999999,
+          "ms": 4699,
+          "route": "single"
+        },
+        "twin-07": {
+          "correct": 1.0,
+          "cost": 0.00136755,
+          "ms": 4285,
+          "route": "single"
+        },
+        "twin-08": {
+          "correct": 1.0,
+          "cost": 0.0038893499999999998,
+          "ms": 14565,
+          "route": "multi"
+        },
+        "pron-06": {
+          "correct": 1.0,
+          "cost": 0.0012807,
+          "ms": 4369,
+          "route": "single"
+        },
+        "pron-07": {
+          "correct": 1.0,
+          "cost": 0.00126705,
+          "ms": 4027,
+          "route": "single"
+        },
+        "pron-08": {
+          "correct": 1.0,
+          "cost": 0.00128505,
+          "ms": 6862,
+          "route": "single"
+        },
+        "num-06": {
+          "correct": 1.0,
+          "cost": 0.0012597,
+          "ms": 4166,
+          "route": "single"
+        },
+        "num-07": {
+          "correct": 1.0,
+          "cost": 0.0013123499999999999,
+          "ms": 4153,
+          "route": "single"
+        },
+        "num-08": {
+          "correct": 1.0,
+          "cost": 2.5049999999999996e-05,
+          "ms": 1134,
+          "route": "none"
+        },
+        "multi-05": {
+          "correct": 1.0,
+          "cost": 0.0013254,
+          "ms": 4323,
+          "route": "single"
+        },
+        "multi-06": {
+          "correct": 1.0,
+          "cost": 0.0011958,
+          "ms": 4380,
+          "route": "single"
+        },
+        "multi-07": {
+          "correct": 1.0,
+          "cost": 0.0011612999999999999,
+          "ms": 4432,
+          "route": "single"
+        },
+        "bio-04": {
+          "correct": 1.0,
+          "cost": 2.16e-05,
+          "ms": 1006,
+          "route": "none"
+        },
+        "bio-05": {
+          "correct": 1.0,
+          "cost": 0.0010636500000000002,
+          "ms": 4922,
+          "route": "single"
+        },
+        "none-03": {
+          "correct": 1.0,
+          "cost": 0.0011553,
+          "ms": 3658,
+          "route": "single"
+        },
+        "none-04": {
+          "correct": 1.0,
+          "cost": 1.38e-05,
+          "ms": 1111,
+          "route": "none"
+        },
+        "rule-04": {
+          "correct": 1.0,
+          "cost": 1.725e-05,
+          "ms": 1701,
+          "route": "none"
+        },
+        "rule-05": {
+          "correct": 1.0,
+          "cost": 1.755e-05,
+          "ms": 1100,
+          "route": "none"
+        },
+        "fame-04": {
+          "correct": 1.0,
+          "cost": 2.175e-05,
+          "ms": 1275,
+          "route": "none"
+        },
+        "fame-05": {
+          "correct": 1.0,
+          "cost": 3.3e-05,
+          "ms": 1429,
+          "route": "none"
+        },
+        "recent-03": {
+          "correct": 1.0,
+          "cost": 0.0012279,
+          "ms": 3644,
+          "route": "single"
+        },
+        "recent-04": {
+          "correct": 1.0,
+          "cost": 0.0011450999999999998,
+          "ms": 3827,
+          "route": "single"
+        },
+        "chain-09": {
+          "correct": 1.0,
+          "cost": 0.00450855,
+          "ms": 14773,
+          "route": "multi"
+        },
+        "chain-10": {
+          "correct": 1.0,
+          "cost": 0.0012495,
+          "ms": 5340,
+          "route": "single"
+        },
+        "chain-11": {
+          "correct": 1.0,
+          "cost": 3.1200000000000006e-05,
+          "ms": 1135,
+          "route": "none"
+        },
+        "chain-12": {
+          "correct": 1.0,
+          "cost": 0.00457515,
+          "ms": 15930,
+          "route": "multi"
+        },
+        "chain-13": {
+          "correct": 1.0,
+          "cost": 0.004679399999999999,
+          "ms": 16665,
+          "route": "multi"
+        },
+        "chain-14": {
+          "correct": 0.0,
+          "cost": 0.0030738000000000002,
+          "ms": 9618,
+          "route": "multi"
+        }
+      }
+    }
+  }
+}

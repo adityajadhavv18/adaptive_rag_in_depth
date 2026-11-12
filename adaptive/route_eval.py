@@ -43,7 +43,7 @@ def grade(question: str, reference: str, answer: str) -> float:
     return next((v for k, v in GRADES.items() if word.startswith(k)), 0.0)
 
 
-def run_route(name: str, golden: dict, fn=None) -> dict:
+def run_route(name: str, golden: dict, fn=None, golden_set: str = TUNE) -> dict:
     fn, extra = fn or routes.ROUTES[name], {}
 
     def pipeline(question: str):
@@ -52,7 +52,8 @@ def run_route(name: str, golden: dict, fn=None) -> dict:
                            "thoughts": list(routes.USAGE["thoughts"]), "added": list(routes.USAGE["added"])}
         return out
 
-    run = evaluate(pipeline, arch=f"cricket_adaptive_{name}", golden_set=TUNE, use_llm_judge=False, compare_to=None)
+    run = evaluate(pipeline, arch=f"cricket_adaptive_{name}", golden_set=golden_set, use_llm_judge=False,
+                   compare_to=None)
     rows = {}
     for q in run.questions:
         g, answer = golden[q.golden_id], q.output.answer
