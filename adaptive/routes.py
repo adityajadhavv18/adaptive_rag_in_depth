@@ -7,7 +7,7 @@
             The answer step then reads every passage the loop collected.
 
 single and multi answer with Fusion #3's answer prompt v2 (the one f6a used: cricket reading rules, [n] citations,
-the exact "I don't know" line), each passage under its article › section, match label, as in every earlier build.
+the exact "I don't know" line; v3 adds three rules in Phase 7), each passage under its article › section, match label.
 Each route returns the harness's PipelineOutput; USAGE holds the last question's number of searches, the loop's
 notes (one per search) and the chunk ids each search added to the pool, for route_eval.py and loop_knobs.py.
 
@@ -35,7 +35,26 @@ from llm_cache import CACHED_MS, chat
 TOP_K = 5  # passages per search
 MAX_SEARCHES = 3  # the loop's brake (Phase 3 varies it)
 NO_ANSWER = "I don't know based on the provided documents."
-ANSWER = PROMPTS["v2"]
+# v3 (Phase 7): v2 plus three reading rules. The first is new: chain-02 and chain-07 had both steps in the loop's
+# pool and still answered about the wrong ground or refused. The other two were parked in Fusion #3 (twin-04,
+# twin-08, multi-06).
+V3_RULES = """- When the question names a match, ground or player only indirectly ("the ground that hosted ...", "the player
+  of the match in ..."), first find in the excerpts which one it is, then answer from excerpts about that one only.
+  The answer may need facts from two different excerpts.
+- A run out names every fielder involved: "run out (Roy/Buttler)" means Roy and Buttler.
+- A batter's score in an innings is where their innings ended, not a score they passed on the way (at stumps, at
+  lunch, a fifty or a hundred).
+If the excerpts do not answer the question"""
+ANSWERS = {"v2": PROMPTS["v2"],
+           "v3": PROMPTS["v2"].replace("If the excerpts do not answer the question", V3_RULES, 1)}
+# v2n (Phase 7): v2, plus the loop's own notes, as in IRCoT, where the answer comes out of the reasoning chain. The
+# notes say which match, ground or player the question means; the facts must still come from the excerpts.
+ANSWERS["v2n"] = PROMPTS["v2"].replace("Question: {question}", """Notes from the search steps (they say which match, \
+ground or player the question means; take every fact from the excerpts):
+{notes}
+
+Question: {question}""")
+assert ANSWERS["v3"] != ANSWERS["v2"] != ANSWERS["v2n"]
 USAGE = {"searches": 0, "thoughts": [], "added": []}
 
 MEMORY = """Answer this cricket question from your own knowledge, in one or two sentences, with the names and numbers
@@ -113,9 +132,9 @@ def _output(answer: str, hits: list[Hit], texts: list[str], replies) -> Pipeline
                           tokens_out=sum(r.tokens_out for r in replies) + hyde.USAGE["tokens_out"])
 
 
-def answer_from(question: str, hits: list[Hit], replies: list) -> PipelineOutput:
+def answer_from(question: str, hits: list[Hit], replies: list, answer: str = "v2", notes: str = "") -> PipelineOutput:
     texts, context = numbered(hits)
-    reply = chat(ANSWER.format(no_answer=NO_ANSWER, context=context, question=question))
+    reply = chat(ANSWERS[answer].format(no_answer=NO_ANSWER, context=context, question=question, notes=notes))
     return _output(reply.text, hits, texts, replies + [reply])
 
 
@@ -127,11 +146,11 @@ def no_search(question: str) -> PipelineOutput:
                           tokens_out=reply.tokens_out)
 
 
-def one_search(question: str, search: str = "bm25") -> PipelineOutput:
+def one_search(question: str, search: str = "bm25", answer: str = "v2") -> PipelineOutput:
     _start()
     hits = SEARCHES[search](question)
     USAGE.update(searches=1, thoughts=[], added=[[h.chunk_id for h in hits]])
-    return answer_from(question, hits, [])
+    return answer_from(question, hits, [], answer)
 
 
 def ircot_step(question: str, context: str, thoughts: list[str], searches: list[str]) -> tuple[object, str | None]:
@@ -157,7 +176,7 @@ STEPS = {"ircot": ircot_step, "reader": reader_step}
 
 
 def search_loop(question: str, max_searches: int = MAX_SEARCHES, step: str = "ircot",
-                search: str = "bm25") -> PipelineOutput:
+                search: str = "bm25", answer: str = "v2") -> PipelineOutput:
     _start()
     find = SEARCHES[search]
     pool, thoughts, replies, searches = find(question), [], [], [question]
@@ -175,7 +194,7 @@ def search_loop(question: str, max_searches: int = MAX_SEARCHES, step: str = "ir
         searches.append(query)
         USAGE["added"].append([h.chunk_id for h in new])
         USAGE["searches"] += 1
-    return answer_from(question, pool, replies)
+    return answer_from(question, pool, replies, answer, notes=" ".join(thoughts))
 
 
 ROUTES = {"none": no_search, "single": one_search, "multi": search_loop}

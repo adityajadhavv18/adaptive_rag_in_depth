@@ -34,9 +34,11 @@ def _load() -> dict:
 
 
 def chat(prompt: str, model: str = "", temperature: float = 0.0, max_tokens: int | None = None,
-         json_mode: bool = False) -> Reply:
+         json_mode: bool = False, sample: int = 0) -> Reply:
+    """sample > 0 keeps several replies to the same prompt apart (votes at temperature > 0)."""
     model = model or settings.llm_model
-    key = hashlib.sha1(json.dumps([model, temperature, max_tokens, prompt] + ["json"] * json_mode).encode()).hexdigest()
+    parts = [model, temperature, max_tokens, prompt] + ["json"] * json_mode + [f"sample {sample}"] * bool(sample)
+    key = hashlib.sha1(json.dumps(parts).encode()).hexdigest()
     cache = _load()
     if key in cache:
         CACHED_MS["ms"] += cache[key]["ms"]
