@@ -8,9 +8,15 @@
 
 single and multi answer with Fusion #3's answer prompt v2 (the one f6a used: cricket reading rules, [n] citations,
 the exact "I don't know" line), each passage under its article › section, match label, as in every earlier build.
-Each route returns the harness's PipelineOutput; USAGE holds the last question's number of searches and the loop's
-reasoning sentences, for route_eval.py.
+Each route returns the harness's PipelineOutput; USAGE holds the last question's number of searches, the loop's
+notes (one per search) and the chunk ids each search added to the pool, for route_eval.py and loop_knobs.py.
+
+Phase 3 adds a second way to take notes between searches, the reader of the week-1 Adaptive sprint
+(rag_sprints/week1/05_adaptive_rag/multistep.py): it writes what it FOUND, what is MISSING and the next search, as
+JSON, and stops when nothing is missing or the next search repeats an earlier one. Same searches, same answer step.
 """
+
+import json
 
 import bridge  # noqa: F401
 from fusion_answer import PROMPTS
@@ -25,7 +31,7 @@ TOP_K = 5  # passages per search
 MAX_SEARCHES = 3  # the loop's brake (Phase 3 varies it)
 NO_ANSWER = "I don't know based on the provided documents."
 ANSWER = PROMPTS["v2"]
-USAGE = {"searches": 0, "thoughts": []}
+USAGE = {"searches": 0, "thoughts": [], "added": []}
 
 MEMORY = """Answer this cricket question from your own knowledge, in one or two sentences, with the names and numbers
 it asks for. If you do not know or are not sure, reply exactly: "I don't know."
@@ -51,6 +57,26 @@ Question: {question}
 Reasoning so far: {thoughts}
 Next sentence:"""
 
+# The sprint's reader, its hospital wording swapped for cricket. It never answers: it only judges the pool and
+# names the next search.
+READ = """You are gathering facts from cricket Wikipedia excerpts to answer a question.
+Check the excerpts below against every part of the question, then reply as JSON:
+{{"found": "<the facts in the excerpts that answer the question, briefly>",
+  "missing": "<the part of the question the excerpts do not answer yet, or empty if nothing is missing>",
+  "next_query": "<a short search for the missing part, or empty if nothing is missing>"}}
+Only count a fact as found if an excerpt states it about the thing the question asks about. When the question names \
+something indirectly ("the ground that hosted ...", "the player of the match in ..."), an excerpt must first say \
+which one it is; until then, that is what is missing.
+The next query must name the exact match, ground, player or team that appears in the excerpts, because the search \
+engine matches exact words. Search for the missing part only, and do not repeat an earlier search.
+
+Earlier searches: {searches}
+
+Question: {question}
+
+Excerpts:
+{context}"""
+
 
 def bm25(query: str, k: int = TOP_K) -> list[Hit]:
     return sparse_search(query, k, BM25, PLAIN)
@@ -74,7 +100,7 @@ def answer_from(question: str, hits: list[Hit], replies: list) -> PipelineOutput
 
 def no_search(question: str) -> PipelineOutput:
     CACHED_MS["ms"] = 0.0
-    USAGE.update(searches=0, thoughts=[])
+    USAGE.update(searches=0, thoughts=[], added=[])
     reply = chat(MEMORY.format(question=question))
     return PipelineOutput(answer=reply.text, contexts=[], context_ids=[], tokens_in=reply.tokens_in,
                           tokens_out=reply.tokens_out)
@@ -82,23 +108,49 @@ def no_search(question: str) -> PipelineOutput:
 
 def one_search(question: str) -> PipelineOutput:
     CACHED_MS["ms"] = 0.0
-    USAGE.update(searches=1, thoughts=[])
-    return answer_from(question, bm25(question), [])
+    hits = bm25(question)
+    USAGE.update(searches=1, thoughts=[], added=[[h.chunk_id for h in hits]])
+    return answer_from(question, hits, [])
 
 
-def search_loop(question: str, max_searches: int = MAX_SEARCHES) -> PipelineOutput:
+def ircot_step(question: str, context: str, thoughts: list[str], searches: list[str]) -> tuple[object, str | None]:
+    """IRCoT: the next reasoning sentence is the next search, until it says "So the answer is"."""
+    reply = chat(REASON.format(context=context, question=question, thoughts=" ".join(thoughts) or "(none)"))
+    return reply, None if "answer is" in reply.text.lower() else reply.text
+
+
+def reader_step(question: str, context: str, thoughts: list[str], searches: list[str]) -> tuple[object, str | None]:
+    """The sprint's reader: search for what is missing; stop when nothing is, or the search repeats."""
+    reply = chat(READ.format(searches="; ".join(searches), question=question, context=context), json_mode=True)
+    try:
+        note = json.loads(reply.text)
+    except json.JSONDecodeError:
+        return reply, None
+    query = str(note.get("next_query") or "").strip()
+    if not str(note.get("missing") or "").strip() or query.lower() in {s.strip().lower() for s in searches}:
+        return reply, None
+    return reply, query
+
+
+STEPS = {"ircot": ircot_step, "reader": reader_step}
+
+
+def search_loop(question: str, max_searches: int = MAX_SEARCHES, step: str = "ircot") -> PipelineOutput:
     CACHED_MS["ms"] = 0.0
-    pool, thoughts, replies = bm25(question), [], []
-    USAGE.update(searches=1, thoughts=thoughts)
+    pool, thoughts, replies, searches = bm25(question), [], [], [question]
+    USAGE.update(searches=1, thoughts=thoughts, added=[[h.chunk_id for h in pool]])
     while True:
         _, context = numbered(pool)
-        reply = chat(REASON.format(context=context, question=question, thoughts=" ".join(thoughts) or "(none)"))
+        reply, query = STEPS[step](question, context, thoughts, searches)
         replies.append(reply)
         thoughts.append(reply.text)
-        if "answer is" in reply.text.lower() or USAGE["searches"] == max_searches:
+        if query is None or USAGE["searches"] == max_searches:
             break
         seen = {h.chunk_id for h in pool}
-        pool += [h for h in bm25(reply.text) if h.chunk_id not in seen]
+        new = [h for h in bm25(query) if h.chunk_id not in seen]
+        pool += new
+        searches.append(query)
+        USAGE["added"].append([h.chunk_id for h in new])
         USAGE["searches"] += 1
     return answer_from(question, pool, replies)
 

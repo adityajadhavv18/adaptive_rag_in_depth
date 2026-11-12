@@ -1,0 +1,974 @@
+{
+  "zero": {
+    "which-01": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1253,
+      "cost": 3.135e-05
+    },
+    "which-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1192,
+      "cost": 3.135e-05
+    },
+    "which-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1172,
+      "cost": 3.105e-05
+    },
+    "which-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 914,
+      "cost": 3.12e-05
+    },
+    "which-05": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1207,
+      "cost": 3.165e-05
+    },
+    "which-06": {
+      "route": "single",
+      "reply": "single",
+      "ms": 1015,
+      "cost": 3.0149999999999998e-05
+    },
+    "twin-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 881,
+      "cost": 2.985e-05
+    },
+    "twin-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 726,
+      "cost": 3.06e-05
+    },
+    "twin-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1434,
+      "cost": 3.09e-05
+    },
+    "twin-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 858,
+      "cost": 3.06e-05
+    },
+    "twin-05": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1162,
+      "cost": 3.0149999999999998e-05
+    },
+    "pron-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 747,
+      "cost": 3.03e-05
+    },
+    "pron-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 684,
+      "cost": 3.15e-05
+    },
+    "pron-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1173,
+      "cost": 3.15e-05
+    },
+    "pron-04": {
+      "route": "single",
+      "reply": "single",
+      "ms": 685,
+      "cost": 2.955e-05
+    },
+    "pron-05": {
+      "route": "single",
+      "reply": "single",
+      "ms": 882,
+      "cost": 2.925e-05
+    },
+    "num-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 777,
+      "cost": 3.03e-05
+    },
+    "num-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 901,
+      "cost": 3.03e-05
+    },
+    "num-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 776,
+      "cost": 3.06e-05
+    },
+    "num-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 753,
+      "cost": 2.97e-05
+    },
+    "num-05": {
+      "route": "single",
+      "reply": "single",
+      "ms": 968,
+      "cost": 2.9100000000000003e-05
+    },
+    "multi-01": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 811,
+      "cost": 3.09e-05
+    },
+    "multi-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 764,
+      "cost": 3.135e-05
+    },
+    "multi-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 687,
+      "cost": 3.165e-05
+    },
+    "multi-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 709,
+      "cost": 3.15e-05
+    },
+    "bio-01": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 696,
+      "cost": 2.94e-05
+    },
+    "bio-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 818,
+      "cost": 2.775e-05
+    },
+    "bio-03": {
+      "route": "single",
+      "reply": "single",
+      "ms": 895,
+      "cost": 2.8800000000000002e-05
+    },
+    "none-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 721,
+      "cost": 2.8800000000000002e-05
+    },
+    "none-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 930,
+      "cost": 2.85e-05
+    },
+    "rule-01": {
+      "route": "none",
+      "reply": "none",
+      "ms": 789,
+      "cost": 2.94e-05
+    },
+    "rule-02": {
+      "route": "none",
+      "reply": "none",
+      "ms": 718,
+      "cost": 2.76e-05
+    },
+    "rule-03": {
+      "route": "none",
+      "reply": "none",
+      "ms": 1092,
+      "cost": 2.835e-05
+    },
+    "fame-01": {
+      "route": "none",
+      "reply": "none",
+      "ms": 795,
+      "cost": 2.79e-05
+    },
+    "fame-02": {
+      "route": "none",
+      "reply": "none",
+      "ms": 793,
+      "cost": 2.8199999999999998e-05
+    },
+    "fame-03": {
+      "route": "single",
+      "reply": "single",
+      "ms": 665,
+      "cost": 2.835e-05
+    },
+    "recent-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 892,
+      "cost": 2.8199999999999998e-05
+    },
+    "recent-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 785,
+      "cost": 2.775e-05
+    },
+    "chain-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 784,
+      "cost": 2.94e-05
+    },
+    "chain-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 783,
+      "cost": 3.03e-05
+    },
+    "chain-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 834,
+      "cost": 2.9100000000000003e-05
+    },
+    "chain-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1042,
+      "cost": 2.97e-05
+    },
+    "chain-05": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 735,
+      "cost": 2.985e-05
+    },
+    "chain-06": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 693,
+      "cost": 3.0449999999999998e-05
+    },
+    "chain-07": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 696,
+      "cost": 2.895e-05
+    },
+    "chain-08": {
+      "route": "single",
+      "reply": "single",
+      "ms": 693,
+      "cost": 2.985e-05
+    }
+  },
+  "few": {
+    "which-01": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 746,
+      "cost": 5.1e-05
+    },
+    "which-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 638,
+      "cost": 5.1e-05
+    },
+    "which-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 739,
+      "cost": 5.0700000000000006e-05
+    },
+    "which-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 811,
+      "cost": 5.085e-05
+    },
+    "which-05": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 720,
+      "cost": 5.13e-05
+    },
+    "which-06": {
+      "route": "single",
+      "reply": "single",
+      "ms": 892,
+      "cost": 4.98e-05
+    },
+    "twin-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 677,
+      "cost": 4.95e-05
+    },
+    "twin-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 856,
+      "cost": 5.025e-05
+    },
+    "twin-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 832,
+      "cost": 5.0549999999999995e-05
+    },
+    "twin-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 678,
+      "cost": 5.025e-05
+    },
+    "twin-05": {
+      "route": "single",
+      "reply": "single",
+      "ms": 769,
+      "cost": 4.98e-05
+    },
+    "pron-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 779,
+      "cost": 4.995e-05
+    },
+    "pron-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 917,
+      "cost": 5.1149999999999996e-05
+    },
+    "pron-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 912,
+      "cost": 5.1149999999999996e-05
+    },
+    "pron-04": {
+      "route": "single",
+      "reply": "single",
+      "ms": 790,
+      "cost": 4.92e-05
+    },
+    "pron-05": {
+      "route": "single",
+      "reply": "single",
+      "ms": 787,
+      "cost": 4.8899999999999996e-05
+    },
+    "num-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 676,
+      "cost": 4.995e-05
+    },
+    "num-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 700,
+      "cost": 4.995e-05
+    },
+    "num-03": {
+      "route": "single",
+      "reply": "single",
+      "ms": 719,
+      "cost": 5.025e-05
+    },
+    "num-04": {
+      "route": "single",
+      "reply": "single",
+      "ms": 713,
+      "cost": 4.935e-05
+    },
+    "num-05": {
+      "route": "single",
+      "reply": "single",
+      "ms": 708,
+      "cost": 4.875e-05
+    },
+    "multi-01": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1167,
+      "cost": 5.0549999999999995e-05
+    },
+    "multi-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 664,
+      "cost": 5.1e-05
+    },
+    "multi-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 727,
+      "cost": 5.13e-05
+    },
+    "multi-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 693,
+      "cost": 5.1149999999999996e-05
+    },
+    "bio-01": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 774,
+      "cost": 4.905e-05
+    },
+    "bio-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 876,
+      "cost": 4.74e-05
+    },
+    "bio-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 665,
+      "cost": 4.8450000000000005e-05
+    },
+    "none-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 891,
+      "cost": 4.8450000000000005e-05
+    },
+    "none-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 846,
+      "cost": 4.815e-05
+    },
+    "rule-01": {
+      "route": "none",
+      "reply": "none",
+      "ms": 749,
+      "cost": 4.905e-05
+    },
+    "rule-02": {
+      "route": "none",
+      "reply": "none",
+      "ms": 672,
+      "cost": 4.725e-05
+    },
+    "rule-03": {
+      "route": "none",
+      "reply": "none",
+      "ms": 786,
+      "cost": 4.8e-05
+    },
+    "fame-01": {
+      "route": "none",
+      "reply": "none",
+      "ms": 684,
+      "cost": 4.755e-05
+    },
+    "fame-02": {
+      "route": "none",
+      "reply": "none",
+      "ms": 734,
+      "cost": 4.7850000000000004e-05
+    },
+    "fame-03": {
+      "route": "single",
+      "reply": "single",
+      "ms": 680,
+      "cost": 4.8e-05
+    },
+    "recent-01": {
+      "route": "single",
+      "reply": "single",
+      "ms": 877,
+      "cost": 4.7850000000000004e-05
+    },
+    "recent-02": {
+      "route": "single",
+      "reply": "single",
+      "ms": 1017,
+      "cost": 4.74e-05
+    },
+    "chain-01": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 698,
+      "cost": 4.905e-05
+    },
+    "chain-02": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 973,
+      "cost": 4.995e-05
+    },
+    "chain-03": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 795,
+      "cost": 4.875e-05
+    },
+    "chain-04": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 788,
+      "cost": 4.935e-05
+    },
+    "chain-05": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 625,
+      "cost": 4.95e-05
+    },
+    "chain-06": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 644,
+      "cost": 5.01e-05
+    },
+    "chain-07": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 757,
+      "cost": 4.86e-05
+    },
+    "chain-08": {
+      "route": "multi",
+      "reply": "multi",
+      "ms": 1534,
+      "cost": 4.95e-05
+    }
+  },
+  "self": {
+    "which-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Murali Vijay was out for 99 runs, caught behind off the bowling of Nathan Lyon.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1315,
+      "cost": 4.47e-05,
+      "answer": "Murali Vijay was out for 99 runs, caught behind off the bowling of Nathan Lyon.",
+      "sure": true,
+      "indirect": false
+    },
+    "which-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Joe Root top-scored for England with 87 runs, and England made a total of 155 runs in their second innings.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1381,
+      "cost": 4.8899999999999996e-05,
+      "answer": "Joe Root top-scored for England with 87 runs, and England made a total of 155 runs in their second innings.",
+      "sure": true,
+      "indirect": false
+    },
+    "which-03": {
+      "route": "single",
+      "reply": "{\n  \"answer\": \"Joe Root was dismissed for 46 runs, caught behind off the bowling of Pat Cummins.\",\n  \"sure\": false,\n  \"indirect\": false\n}",
+      "ms": 1239,
+      "cost": 4.44e-05,
+      "answer": "Joe Root was dismissed for 46 runs, caught behind off the bowling of Pat Cummins.",
+      "sure": false,
+      "indirect": false
+    },
+    "which-04": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Ajinkya Rahane was out for 89 runs, caught by Cameron Green.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1197,
+      "cost": 4.3349999999999997e-05,
+      "answer": "Ajinkya Rahane was out for 89 runs, caught by Cameron Green.",
+      "sure": true,
+      "indirect": false
+    },
+    "which-05": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Washington Sundar and Shardul Thakur added 123 runs together in India's first innings.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1223,
+      "cost": 4.5e-05,
+      "answer": "Washington Sundar and Shardul Thakur added 123 runs together in India's first innings.",
+      "sure": true,
+      "indirect": false
+    },
+    "which-06": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"MS Dhoni and Gautam Gambhir added 109 runs together in the 2011 Cricket World Cup final.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1066,
+      "cost": 4.59e-05,
+      "answer": "MS Dhoni and Gautam Gambhir added 109 runs together in the 2011 Cricket World Cup final.",
+      "sure": true,
+      "indirect": false
+    },
+    "twin-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Virat Kohli was dismissed LBW (leg before wicket) by Pat Cummins.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1814,
+      "cost": 4.26e-05,
+      "answer": "Virat Kohli was dismissed LBW (leg before wicket) by Pat Cummins.",
+      "sure": true,
+      "indirect": false
+    },
+    "twin-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Cheteshwar Pujara top-scored for India with a score of 123 runs.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1580,
+      "cost": 4.3950000000000004e-05,
+      "answer": "Cheteshwar Pujara top-scored for India with a score of 123 runs.",
+      "sure": true,
+      "indirect": false
+    },
+    "twin-03": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Mitchell Johnson bowled the last over for Mumbai Indians, and Rising Pune Supergiant needed 11 runs from it.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1296,
+      "cost": 4.785e-05,
+      "answer": "Mitchell Johnson bowled the last over for Mumbai Indians, and Rising Pune Supergiant needed 11 runs from it.",
+      "sure": true,
+      "indirect": false
+    },
+    "twin-04": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Ajinkya Rahane scored a century for India in the Boxing Day Test at the MCG in December 2020. His innings ended when he was dismissed for 112 runs, caught at slip off the bowling of Pat Cummins.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1950,
+      "cost": 6.135e-05,
+      "answer": "Ajinkya Rahane scored a century for India in the Boxing Day Test at the MCG in December 2020. His innings ended when he was dismissed for 112 runs, caught at slip off the bowling of Pat Cummins.",
+      "sure": true,
+      "indirect": false
+    },
+    "twin-05": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Carlos Brathwaite scored 101 runs against New Zealand at the 2019 Cricket World Cup.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1502,
+      "cost": 4.4699999999999996e-05,
+      "answer": "Carlos Brathwaite scored 101 runs against New Zealand at the 2019 Cricket World Cup.",
+      "sure": true,
+      "indirect": false
+    },
+    "pron-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Pat Cummins took five wickets.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 989,
+      "cost": 3.6450000000000005e-05,
+      "answer": "Pat Cummins took five wickets.",
+      "sure": true,
+      "indirect": false
+    },
+    "pron-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"In the fifth Test of India's 2014 tour of England at The Oval, Bhuvneshwar Kumar and Mohammed Shami put on a last-wicket partnership worth 111 runs.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1553,
+      "cost": 5.684999999999999e-05,
+      "answer": "In the fifth Test of India's 2014 tour of England at The Oval, Bhuvneshwar Kumar and Mohammed Shami put on a last-wicket partnership worth 111 runs.",
+      "sure": true,
+      "indirect": false
+    },
+    "pron-03": {
+      "route": "single",
+      "reply": "{\n  \"answer\": \"England's score at stumps on day two was 226 for 6, and the wicket was taken by Ryan Harris.\",\n  \"sure\": false,\n  \"indirect\": false\n}",
+      "ms": 1372,
+      "cost": 4.8450000000000005e-05,
+      "answer": "England's score at stumps on day two was 226 for 6, and the wicket was taken by Ryan Harris.",
+      "sure": false,
+      "indirect": false
+    },
+    "pron-04": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Jasprit Bumrah was dismissed caught behind off the bowling of Josh Hazlewood.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1077,
+      "cost": 4.23e-05,
+      "answer": "Jasprit Bumrah was dismissed caught behind off the bowling of Josh Hazlewood.",
+      "sure": true,
+      "indirect": false
+    },
+    "pron-05": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Australia set England a target of 412 runs in the Lord's Test of the 2015 Ashes.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1227,
+      "cost": 4.44e-05,
+      "answer": "Australia set England a target of 412 runs in the Lord's Test of the 2015 Ashes.",
+      "sure": true,
+      "indirect": false
+    },
+    "num-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Josh Hazlewood's bowling figures were 5 wickets for 8 runs.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1377,
+      "cost": 4.1849999999999994e-05,
+      "answer": "Josh Hazlewood's bowling figures were 5 wickets for 8 runs.",
+      "sure": true,
+      "indirect": false
+    },
+    "num-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Ben Stokes faced 219 balls for his unbeaten 135 in the Headingley Test of the 2019 Ashes.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1207,
+      "cost": 4.725e-05,
+      "answer": "Ben Stokes faced 219 balls for his unbeaten 135 in the Headingley Test of the 2019 Ashes.",
+      "sure": true,
+      "indirect": false
+    },
+    "num-03": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Jasprit Bumrah took 6 wickets for 33 runs in Australia's first innings.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1328,
+      "cost": 4.335e-05,
+      "answer": "Jasprit Bumrah took 6 wickets for 33 runs in Australia's first innings.",
+      "sure": true,
+      "indirect": false
+    },
+    "num-04": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Mitchell Santner took 2 wickets for 40 runs in his 10 overs against the Netherlands at the 2023 Cricket World Cup in Hyderabad.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1422,
+      "cost": 5.025e-05,
+      "answer": "Mitchell Santner took 2 wickets for 40 runs in his 10 overs against the Netherlands at the 2023 Cricket World Cup in Hyderabad.",
+      "sure": true,
+      "indirect": false
+    },
+    "num-05": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Sunrisers Hyderabad scored 208 runs batting first in the 2016 IPL final.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1193,
+      "cost": 4.185e-05,
+      "answer": "Sunrisers Hyderabad scored 208 runs batting first in the 2016 IPL final.",
+      "sure": true,
+      "indirect": false
+    },
+    "multi-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Rohit Sharma scored 47 runs for India, and Travis Head made 137 runs in Australia's chase.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1080,
+      "cost": 4.6049999999999994e-05,
+      "answer": "Rohit Sharma scored 47 runs for India, and Travis Head made 137 runs in Australia's chase.",
+      "sure": true,
+      "indirect": false
+    },
+    "multi-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"India chased a target of 328 runs and Shubman Gill scored 91 runs.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1195,
+      "cost": 4.41e-05,
+      "answer": "India chased a target of 328 runs and Shubman Gill scored 91 runs.",
+      "sure": true,
+      "indirect": false
+    },
+    "multi-03": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Joe Root scored 77 runs and Jonny Bairstow scored 36 runs before they were out.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1437,
+      "cost": 4.62e-05,
+      "answer": "Joe Root scored 77 runs and Jonny Bairstow scored 36 runs before they were out.",
+      "sure": true,
+      "indirect": false
+    },
+    "multi-04": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Fakhar Zaman was reprieved on a score of 3 runs due to a no-ball and went on to score 114 runs.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1296,
+      "cost": 5.0849999999999996e-05,
+      "answer": "Fakhar Zaman was reprieved on a score of 3 runs due to a no-ball and went on to score 114 runs.",
+      "sure": true,
+      "indirect": false
+    },
+    "bio-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Jasprit Bumrah's first Test wicket was of the batsman Virat Kohli, and he made his Test debut against Australia at the Adelaide Oval.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1152,
+      "cost": 5.0549999999999995e-05,
+      "answer": "Jasprit Bumrah's first Test wicket was of the batsman Virat Kohli, and he made his Test debut against Australia at the Adelaide Oval.",
+      "sure": true,
+      "indirect": false
+    },
+    "bio-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Nathan Lyon's first Test wicket was Ricky Ponting.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1229,
+      "cost": 3.6299999999999995e-05,
+      "answer": "Nathan Lyon's first Test wicket was Ricky Ponting.",
+      "sure": true,
+      "indirect": false
+    },
+    "bio-03": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"The Perth Stadium was announced to host the fifth Ashes Test in October 2024.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1307,
+      "cost": 4.155e-05,
+      "answer": "The Perth Stadium was announced to host the fifth Ashes Test in October 2024.",
+      "sure": true,
+      "indirect": false
+    },
+    "none-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"India won the fifth Test of the 2014–15 tour of Australia.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1343,
+      "cost": 4.034999999999999e-05,
+      "answer": "India won the fifth Test of the 2014–15 tour of Australia.",
+      "sure": true,
+      "indirect": false
+    },
+    "none-02": {
+      "route": "single",
+      "reply": "{\n  \"answer\": \"Mitchell Starc\",\n  \"sure\": false,\n  \"indirect\": false\n}",
+      "ms": 1121,
+      "cost": 3.345e-05,
+      "answer": "Mitchell Starc",
+      "sure": false,
+      "indirect": false
+    },
+    "rule-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"If both teams finish with the same score in a Twenty20 match, the winner is decided by a Super Over, where each team bats for one additional over.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1591,
+      "cost": 5.0549999999999995e-05,
+      "answer": "If both teams finish with the same score in a Twenty20 match, the winner is decided by a Super Over, where each team bats for one additional over.",
+      "sure": true,
+      "indirect": false
+    },
+    "rule-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Australia and England\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1079,
+      "cost": 3.195e-05,
+      "answer": "Australia and England",
+      "sure": true,
+      "indirect": false
+    },
+    "rule-03": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"The Duckworth–Lewis method is used to calculate target scores in rain-affected limited-overs cricket matches.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1948,
+      "cost": 4.35e-05,
+      "answer": "The Duckworth–Lewis method is used to calculate target scores in rain-affected limited-overs cricket matches.",
+      "sure": true,
+      "indirect": false
+    },
+    "fame-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"India won the 2011 Cricket World Cup.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1037,
+      "cost": 3.585e-05,
+      "answer": "India won the 2011 Cricket World Cup.",
+      "sure": true,
+      "indirect": false
+    },
+    "fame-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Rajasthan Royals\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1137,
+      "cost": 3.255e-05,
+      "answer": "Rajasthan Royals",
+      "sure": true,
+      "indirect": false
+    },
+    "fame-03": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"Brett Lee took the first hat-trick in a T20 international.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1622,
+      "cost": 3.93e-05,
+      "answer": "Brett Lee took the first hat-trick in a T20 international.",
+      "sure": true,
+      "indirect": false
+    },
+    "recent-01": {
+      "route": "single",
+      "reply": "{\n  \"answer\": \"I do not have information on the winner of the 2024 Men's T20 World Cup as it is beyond my knowledge cutoff date.\",\n  \"sure\": false,\n  \"indirect\": false\n}",
+      "ms": 1518,
+      "cost": 4.6349999999999995e-05,
+      "answer": "I do not have information on the winner of the 2024 Men's T20 World Cup as it is beyond my knowledge cutoff date.",
+      "sure": false,
+      "indirect": false
+    },
+    "recent-02": {
+      "route": "single",
+      "reply": "{\"answer\": \"I do not have information on the winner of the 2025 IPL as it is beyond my knowledge cutoff date of October 2023.\",\n  \"sure\": false,\n  \"indirect\": false}",
+      "ms": 1270,
+      "cost": 4.47e-05,
+      "answer": "I do not have information on the winner of the 2025 IPL as it is beyond my knowledge cutoff date of October 2023.",
+      "sure": false,
+      "indirect": false
+    },
+    "chain-01": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"The two ends of the ground that hosted the 2023 World Test Championship final, which was played at The Oval, are called the Pavilion End and the Vauxhall End.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1690,
+      "cost": 5.295e-05,
+      "answer": "The two ends of the ground that hosted the 2023 World Test Championship final, which was played at The Oval, are called the Pavilion End and the Vauxhall End.",
+      "sure": true,
+      "indirect": false
+    },
+    "chain-02": {
+      "route": "none",
+      "reply": "{\n  \"answer\": \"The Wankhede Stadium in Mumbai took about 3 years to build and opened in 1975.\",\n  \"sure\": true,\n  \"indirect\": false\n}",
+      "ms": 1099,
+      "cost": 4.484999999999999e-05,
+      "answer": "The Wankhede Stadium in Mumbai took about 3 years to build and opened in 1975.",
+      "sure": true,
+      "indirect": false
+    },
+    "chain-03": {
+      "route": "multi",
+      "reply": "{\n  \"answer\": \"I do not have information about the 2025 IPL final or the stadium that hosted it, as my knowledge only goes up to October 2023.\",\n  \"sure\": false,\n  \"indirect\": true\n}",
+      "ms": 1671,
+      "cost": 4.965e-05,
+      "answer": "I do not have information about the 2025 IPL final or the stadium that hosted it, as my knowledge only goes up to October 2023.",
+      "sure": false,
+      "indirect": true
+    },
+    "chain-04": {
+      "route": "multi",
+      "reply": "{\n  \"answer\": \"I do not have information about the specific ground or its capacity for the first Test of India's 2025 tour of England.\",\n  \"sure\": false,\n  \"indirect\": true\n}",
+      "ms": 1701,
+      "cost": 4.6649999999999996e-05,
+      "answer": "I do not have information about the specific ground or its capacity for the first Test of India's 2025 tour of England.",
+      "sure": false,
+      "indirect": true
+    },
+    "chain-05": {
+      "route": "single",
+      "reply": "{\n  \"answer\": \"I do not have information about the stadium that hosted the first Test of the 2025–26 Ashes or its opening date.\",\n  \"sure\": false,\n  \"indirect\": false\n}",
+      "ms": 1388,
+      "cost": 4.8e-05,
+      "answer": "I do not have information about the stadium that hosted the first Test of the 2025–26 Ashes or its opening date.",
+      "sure": false,
+      "indirect": false
+    },
+    "chain-06": {
+      "route": "none",
+      "reply": "{\"answer\": \"The first Test at the Adelaide Oval was played in 1884.\", \"sure\": true, \"indirect\": true}",
+      "ms": 1137,
+      "cost": 3.78e-05,
+      "answer": "The first Test at the Adelaide Oval was played in 1884.",
+      "sure": true,
+      "indirect": true
+    },
+    "chain-07": {
+      "route": "single",
+      "reply": "{\n  \"answer\": \"I do not have information about the 2024 IPL final or its player of the match.\",\n  \"sure\": false,\n  \"indirect\": false\n}",
+      "ms": 1385,
+      "cost": 4.23e-05,
+      "answer": "I do not have information about the 2024 IPL final or its player of the match.",
+      "sure": false,
+      "indirect": false
+    },
+    "chain-08": {
+      "route": "multi",
+      "reply": "{\n  \"answer\": \"The stadium that hosted the first Test of India's 2024–25 tour of Australia is likely to be the Adelaide Oval, which has a capacity of around 53,500.\",\n  \"sure\": false,\n  \"indirect\": true\n}",
+      "ms": 2106,
+      "cost": 5.3400000000000004e-05,
+      "answer": "The stadium that hosted the first Test of India's 2024–25 tour of Australia is likely to be the Adelaide Oval, which has a capacity of around 53,500.",
+      "sure": false,
+      "indirect": true
+    }
+  }
+}

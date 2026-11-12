@@ -43,13 +43,13 @@ def grade(question: str, reference: str, answer: str) -> float:
     return next((v for k, v in GRADES.items() if word.startswith(k)), 0.0)
 
 
-def run_route(name: str, golden: dict) -> dict:
-    fn, extra = routes.ROUTES[name], {}
+def run_route(name: str, golden: dict, fn=None) -> dict:
+    fn, extra = fn or routes.ROUTES[name], {}
 
     def pipeline(question: str):
         out = fn(question)
         extra[question] = {"cached_ms": llm_cache.CACHED_MS["ms"], "searches": routes.USAGE["searches"],
-                           "thoughts": list(routes.USAGE["thoughts"])}
+                           "thoughts": list(routes.USAGE["thoughts"]), "added": list(routes.USAGE["added"])}
         return out
 
     run = evaluate(pipeline, arch=f"cricket_adaptive_{name}", golden_set=TUNE, use_llm_judge=False, compare_to=None)
@@ -65,7 +65,7 @@ def run_route(name: str, golden: dict) -> dict:
                       "recall": q.scores.get("evidence_recall"),
                       "cost": cost_usd(q.output.tokens_in, q.output.tokens_out, settings.llm_model),
                       "ms": round(q.latency_ms + x["cached_ms"]), "searches": x["searches"],
-                      "thoughts": x["thoughts"], "answer": answer}
+                      "thoughts": x["thoughts"], "added": x["added"], "answer": answer}
     return rows
 
 

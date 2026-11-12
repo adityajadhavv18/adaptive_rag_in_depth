@@ -1,8 +1,8 @@
 """Every LLM call this build makes (answers, loop steps, grades), cached on disk so a re-run costs $0.
 
-The key is the model, temperature and full prompt, so changing a prompt is a new call. A cached reply keeps the
-tokens and time of the original call: costs and latencies stay the real ones. CACHED_MS sums the original time of
-replies served from the cache, so a pipeline can add it back to the harness's live latency.
+The key is the model, temperature and full prompt (plus "json" in JSON mode), so changing a prompt is a new call.
+A cached reply keeps the tokens and time of the original call: costs and latencies stay the real ones. CACHED_MS
+sums the original time of replies served from the cache, so a pipeline can add it back to the harness's live latency.
 """
 
 import hashlib
@@ -33,16 +33,18 @@ def _load() -> dict:
     return _cache
 
 
-def chat(prompt: str, model: str = "", temperature: float = 0.0, max_tokens: int | None = None) -> Reply:
+def chat(prompt: str, model: str = "", temperature: float = 0.0, max_tokens: int | None = None,
+         json_mode: bool = False) -> Reply:
     model = model or settings.llm_model
-    key = hashlib.sha1(json.dumps([model, temperature, max_tokens, prompt]).encode()).hexdigest()
+    key = hashlib.sha1(json.dumps([model, temperature, max_tokens, prompt] + ["json"] * json_mode).encode()).hexdigest()
     cache = _load()
     if key in cache:
         CACHED_MS["ms"] += cache[key]["ms"]
         return Reply(**cache[key])
     start = time.perf_counter()
+    extra = {"response_format": {"type": "json_object"}} if json_mode else {}
     resp = traced_openai().chat.completions.create(model=model, temperature=temperature, max_tokens=max_tokens,
-                                                   messages=[{"role": "user", "content": prompt}])
+                                                   messages=[{"role": "user", "content": prompt}], **extra)
     reply = Reply(resp.choices[0].message.content.strip(), resp.usage.prompt_tokens, resp.usage.completion_tokens,
                   (time.perf_counter() - start) * 1000)
     cache[key] = reply.__dict__
