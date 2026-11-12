@@ -14,11 +14,16 @@ notes (one per search) and the chunk ids each search added to the pool, for rout
 Phase 3 adds a second way to take notes between searches, the reader of the week-1 Adaptive sprint
 (rag_sprints/week1/05_adaptive_rag/multistep.py): it writes what it FOUND, what is MISSING and the next search, as
 JSON, and stops when nothing is missing or the next search repeats an earlier one. Same searches, same answer step.
+
+Phase 6 adds a second search under single and multi: f6a's (Fusion #3's f5a: 4 keyword rewrites + the query, each
+searched dense, BM25 and SPLADE on the notes index, RRF k=1, LLM rerank of the top 20). Its rewrite and rerank calls
+keep their own caches and report tokens and cached time in Contextual's hyde.USAGE, which the routes add in.
 """
 
 import json
 
 import bridge  # noqa: F401
+import hyde
 from fusion_answer import PROMPTS
 from ingest import BM25
 from ladder import labelled
@@ -82,14 +87,30 @@ def bm25(query: str, k: int = TOP_K) -> list[Hit]:
     return sparse_search(query, k, BM25, PLAIN)
 
 
+def f6a(query: str, k: int = TOP_K) -> list[Hit]:
+    import fusion_ladder  # registers f5a in Contextual's RUNGS; loaded only when this search is used
+    return fusion_ladder.RUNGS["f5a"][1](query, k)
+
+
+SEARCHES = {"bm25": bm25, "f6a": f6a}
+
+
+def _start():
+    """Reset the per-question counters: cached LLM time, and the f6a search's own LLM tokens and time."""
+    CACHED_MS["ms"] = 0.0
+    hyde.USAGE.update(tokens_in=0, tokens_out=0, llm_ms=0.0)
+
+
 def numbered(hits: list[Hit]) -> tuple[list[str], str]:
     texts = [labelled(h) for h in hits]
     return texts, "\n\n".join(f"[{i}] {t}" for i, t in enumerate(texts, start=1))
 
 
 def _output(answer: str, hits: list[Hit], texts: list[str], replies) -> PipelineOutput:
+    CACHED_MS["ms"] += hyde.USAGE["llm_ms"]  # the search's cached LLM time (0 for BM25)
     return PipelineOutput(answer=answer, contexts=texts, context_ids=[h.doc_id for h in hits],
-                          tokens_in=sum(r.tokens_in for r in replies), tokens_out=sum(r.tokens_out for r in replies))
+                          tokens_in=sum(r.tokens_in for r in replies) + hyde.USAGE["tokens_in"],
+                          tokens_out=sum(r.tokens_out for r in replies) + hyde.USAGE["tokens_out"])
 
 
 def answer_from(question: str, hits: list[Hit], replies: list) -> PipelineOutput:
@@ -99,16 +120,16 @@ def answer_from(question: str, hits: list[Hit], replies: list) -> PipelineOutput
 
 
 def no_search(question: str) -> PipelineOutput:
-    CACHED_MS["ms"] = 0.0
+    _start()
     USAGE.update(searches=0, thoughts=[], added=[])
     reply = chat(MEMORY.format(question=question))
     return PipelineOutput(answer=reply.text, contexts=[], context_ids=[], tokens_in=reply.tokens_in,
                           tokens_out=reply.tokens_out)
 
 
-def one_search(question: str) -> PipelineOutput:
-    CACHED_MS["ms"] = 0.0
-    hits = bm25(question)
+def one_search(question: str, search: str = "bm25") -> PipelineOutput:
+    _start()
+    hits = SEARCHES[search](question)
     USAGE.update(searches=1, thoughts=[], added=[[h.chunk_id for h in hits]])
     return answer_from(question, hits, [])
 
@@ -135,9 +156,11 @@ def reader_step(question: str, context: str, thoughts: list[str], searches: list
 STEPS = {"ircot": ircot_step, "reader": reader_step}
 
 
-def search_loop(question: str, max_searches: int = MAX_SEARCHES, step: str = "ircot") -> PipelineOutput:
-    CACHED_MS["ms"] = 0.0
-    pool, thoughts, replies, searches = bm25(question), [], [], [question]
+def search_loop(question: str, max_searches: int = MAX_SEARCHES, step: str = "ircot",
+                search: str = "bm25") -> PipelineOutput:
+    _start()
+    find = SEARCHES[search]
+    pool, thoughts, replies, searches = find(question), [], [], [question]
     USAGE.update(searches=1, thoughts=thoughts, added=[[h.chunk_id for h in pool]])
     while True:
         _, context = numbered(pool)
@@ -147,7 +170,7 @@ def search_loop(question: str, max_searches: int = MAX_SEARCHES, step: str = "ir
         if query is None or USAGE["searches"] == max_searches:
             break
         seen = {h.chunk_id for h in pool}
-        new = [h for h in bm25(query) if h.chunk_id not in seen]
+        new = [h for h in find(query) if h.chunk_id not in seen]
         pool += new
         searches.append(query)
         USAGE["added"].append([h.chunk_id for h in new])
